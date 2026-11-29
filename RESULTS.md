@@ -70,6 +70,21 @@ than the posted 10-vertex one.
 `check_issues.py` checks the posted graphs from the definitions. For ca1db8c6 it checks the forcing set; the lower bound
 rests on the argument written in the issue. These entries are separate from the screen counts above.
 
+## A stricter check (29 November 2026)
+A separate OpenAI GPT 6.1 Sol (Codex) session audited other candidates from the screen under a stricter rule: reject a
+result if its graph, or an immediate variation, is already published, even for another purpose. Its final figures:
+25 shortlisted, 24 refutations confirmed, 23 excluded as public or immediate consequences, 1 set aside because that
+prior-work check was incomplete, 1 not verified, **0 admitted**.
+
+What this means for issues #9 and #10:
+- It treats line 575 (#9) as an immediate variation of a published graph.
+- It verified 94b0d5a1 (line 733) and had passed it until #10 reported it; it was then excluded for that reason. This
+  was before the check on published graphs that removed its other late candidate.
+- It recorded the other six statements in #10 as reported by that issue and did not vet them.
+- So none of the eight has independent support under this stricter rule. "No earlier report found" refers to public
+  refutations of the statements in a limited search. It is not a claim that the graphs or ideas are new; some are
+  likely standard constructions.
+
 ## Reproduce
 Follow the setup in the README, then run from inside `code/`. Note that `screen.py` overwrites `results.json`.
 
