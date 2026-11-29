@@ -6,7 +6,8 @@ suggests about the cost of verification.
 **No priority is established.** The five refutations written up in detail were mostly public already, and many of the
 results from the computer screen are probably known. Eight statements for which no earlier report was found were
 submitted as AutoGraphForge issues [#9](https://github.com/JanPastorek/AutoGraphForge/issues/9) (one) and [#10](https://github.com/JanPastorek/AutoGraphForge/issues/10) (seven).
-`code/check_issues.py` checks those graphs. Nothing here is peer reviewed or checked by a human mathematician.
+`code/check_issues.py` checks those graphs. This refers to refutations of the statements,
+not to newness of the graphs: see the stricter check in [RESULTS.md](RESULTS.md). Nothing here is peer reviewed or checked by a human mathematician.
 
 ## Read
 | File | What it is |
