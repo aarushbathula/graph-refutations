@@ -1,0 +1,1082 @@
+statement,tag,touch,stage,vertices,edges,graph6,check
+((nontrivial) ∧ (connected)) ⇒ burning_number ≤ (slater + 1),promising:class,2860,2 hand-picked families n<=19,15,19,NzXb@?@?G?_@?@??_?G,verified
+((nontrivial) ∧ (connected)) ⇒ (burning_number + -1) ≤ slater,promising:class,2860,2 hand-picked families n<=19,15,19,NzXb@?@?G?_@?@??_?G,verified
+((nontrivial) ∧ (connected)) ⇒ power_domination_number ≤ ((3 · burning_number) + -5),promising:class,1482,1.4 random n=8..16,15,14,Ns`AA@?@?G?O?_A?@??,verified
+((nontrivial) ∧ (connected)) ⇒ (((1/3) · power_domination_number) + (5/3)) ≤ burning_number,promising:class,1482,1.4 random n=8..16,15,14,Ns`AA@?@?G?O?_A?@??,verified
+((nontrivial) ∧ (chordal)) ⇒ power_domination_number ≤ ((3 · radius) + -2),trivial:decorative,652,2 hand-picked families n<=19,15,14,NsOGQ?@?Q??@?AO?G??,verified
+((nontrivial) ∧ (chordal)) ⇒ total_domination_number ≤ ((4 · slater) + -2),trivial:decorative,652,1.2 random n=8..16,12,14,KjGp_?B??Ga?,verified
+((nontrivial) ∧ (chordal)) ⇒ radius ≤ ((3 · slater) + -2),trivial:decorative,652,2 hand-picked families n<=19,15,19,NzXb@?@?G?_@?@??_?G,verified
+(((nontrivial) ∧ (chordal)) ∧ (planar)) ⇒ radius ≤ ((2 · slater) + -1),promising:class,555,1.1 random n=8..16,10,11,IgCWXOC?G,verified
+(((nontrivial) ∧ (chordal)) ∧ (planar)) ⇒ diameter ≤ ((4 · slater) + -2),promising:class,469,1.1 random n=8..16,10,11,IgCWXOC?G,verified
+((nontrivial) ∧ (K_4_free)) ⇒ chromatic_number ≤ (clique_number + 1),trivial:known,357,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+(((nontrivial) ∧ (chordal)) ∧ (claw_free)) ⇒ slater ≤ radius,promising:class,352,2 hand-picked families n<=19,15,24,N~}AAC_GG_A@A?A?__?,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (eulerian)) ⇒ connected_zero_forcing_number ≤ total_zero_forcing_number,promising:class,351,1.1 random n=8..16,16,30,OwCRagOC?ODQIC?I?GX?b,verified
+((nontrivial) ∧ (regular)) ⇒ two_rainbow_domination_number ≤ roman_domination_number,promising:class,312,1.1 random n=8..16,10,20,IvdBPGFBW,verified
+(((nontrivial) ∧ (claw_free)) ∧ (planar)) ⇒ power_domination_number ≤ burning_number,promising:class,306,1.3 random n=8..16,12,18,KxKwGKOCGO@@,verified
+(((nontrivial) ∧ (chordal)) ∧ (claw_free)) ⇒ power_domination_number ≤ burning_number,promising:class,305,1.3 random n=8..16,12,18,KxKwGKOCGO@@,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ connected_zero_forcing_number ≤ total_zero_forcing_number,promising:class,289,1.2 random n=8..16,11,14,Juc_GCB?___,verified
+((nontrivial) ∧ (triangle_free)) ⇒ well_splitting_number ≤ matching_number,promising:class,284,1.1 random n=8..16,11,22,Js`Ba_lN?]?,verified
+((nontrivial) ∧ (triangle_free)) ⇒ chromatic_number ≤ burning_number,promising:class,282,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+((nontrivial) ∧ (regular)) ⇒ two_rainbow_domination_number ≤ (2 · domination_number),promising:class,282,1.1 random n=8..16,10,20,IvdBPGFBW,verified
+((nontrivial) ∧ (planar)) ⇒ total_zero_forcing_number ≤ three_rainbow_domination_number,promising:class,280,2 hand-picked families n<=19,11,18,J{aKB@`B?W_,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ power_domination_number ≤ sub_total_domination_number,promising:class,252,1.1 random n=8..16,11,12,J{qCA@?C?_?,verified
+((nontrivial) ∧ (planar)) ⇒ connected_zero_forcing_number ≤ ((4 · total_zero_forcing_number) + -6),trivial:decorative,237,2 hand-picked families n<=19,13,13,LiCGGC@?G?_@?B,verified
+((nontrivial) ∧ (triangle_free)) ⇒ chromatic_number ≤ ((2 · clique_number) + -1),trivial:decorative,221,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (planar)) ⇒ vertex_clique_cover_number ≤ three_rainbow_domination_number,promising:class,220,3.14 mutate near-misses,19,30,RsP_OWA?_@?E?Q?B??OGCK?KO?_?aG,verified
+(((nontrivial) ∧ (chordal)) ∧ (claw_free)) ⇒ total_domination_number ≤ ((4 · burning_number) + -6),promising:class,219,1.2 random n=8..16,11,13,JgKhW?B??G_,verified
+(nontrivial) ⇒ chromatic_number ≤ ((3/2) · clique_number),promising:universal,199,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+((nontrivial) ∧ (triangle_free)) ⇒ chromatic_number ≤ 3,promising:class,194,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ connected_zero_forcing_number ≤ total_zero_forcing_number,promising:class,191,3.14 mutate near-misses,11,15,JugOgGD?_C_,verified
+((nontrivial) ∧ (claw_free)) ⇒ two_rainbow_domination_number ≤ (roman_domination_number + 1),promising:class,191,1.1 random n=8..16,10,16,I~?gW_AHg,verified
+(((nontrivial) ∧ (planar)) ∧ (triangle_free)) ⇒ edge_cover_number ≤ three_rainbow_domination_number,promising:class,190,3.14 mutate near-misses,19,30,RsP_OWA?_@?E?Q?B??OGCK?KO?_?aG,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (planar)) ⇒ two_rainbow_domination_number ≤ (2 · residue),promising:class,184,2 hand-picked families n<=19,17,25,Pt`RI@@G@?a?C@@??_GC??_C,verified
+(nontrivial) ⇒ power_domination_number ≤ ((2 · burning_number) + -2),promising:universal,175,1.4 random n=8..16,15,14,Ns`AA@?@?G?O?_A?@??,verified
+((nontrivial) ∧ (planar)) ⇒ positive_semidefinite_zero_forcing_number ≤ three_rainbow_domination_number,promising:class,167,2 hand-picked families n<=19,11,24,J|uCKED]?N?,verified
+(((nontrivial) ∧ (chordal)) ∧ (connected)) ⇒ power_domination_number ≤ sub_total_domination_number,promising:class,164,1.1 random n=8..16,10,11,IzCQA?_G?,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ sub_total_domination_number ≤ burning_number,promising:class,163,2 hand-picked families n<=19,15,21,N{dAH?`?OA_C?HG?C?G,verified
+((nontrivial) ∧ (K_4_free)) ⇒ chromatic_number ≤ 4,promising:class,163,3.15 mutate near-misses,12,32,K}mpGTQFwIdF,verified
+(((nontrivial) ∧ (eulerian)) ∧ (triangle_free)) ⇒ domination_number ≤ min_maximal_matching_number,promising:class,163,2 hand-picked families n<=19,14,18,Ms`@G_CB?@?PA_AO?,verified
+((nontrivial) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ ((4 · total_zero_forcing_number) + -6),trivial:decorative,149,2 hand-picked families n<=19,13,13,LiCGGC@?G?_@?B,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (regular)) ⇒ sub_total_domination_number ≤ (outer_connected_domination_number + 1),promising:class,143,1.1 random n=8..16,16,24,OsP?OSAHP@?@?@D@A?O@D,verified
+((nontrivial) ∧ (triangle_free)) ⇒ positive_semidefinite_zero_forcing_number ≤ vertex_clique_cover_number,promising:class,140,1.2 random n=8..16,16,47,OsaBj@?OBg@^A}NKFe?z_,verified
+(((nontrivial) ∧ (regular)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ total_zero_forcing_number,promising:class,139,1.1 random n=8..16,16,24,OsToPCA??@_A?S?B??o@B,verified
+(((nontrivial) ∧ (regular)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ zero_forcing_number,promising:class,139,1.1 random n=8..16,16,24,OsP@@WOC?C?QBG?I?B??J,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ connected_zero_forcing_number ≤ ((4 · total_zero_forcing_number) + -6),trivial:decorative,137,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+(((nontrivial) ∧ (planar)) ∧ (triangle_free)) ⇒ (min_maximal_matching_number + 1) ≤ roman_domination_number,promising:class,136,3.1 mutate near-misses,10,12,IpC_IS_?W,verified
+((nontrivial) ∧ (K_4_free)) ⇒ three_rainbow_domination_number ≤ (3 · residue),promising:class,130,1.1 random n=8..16,14,42,MumeBXCOxbdQDjFh?,verified
+(((nontrivial) ∧ (eulerian)) ∧ (regular)) ⇒ two_rainbow_domination_number ≤ (2 · restrained_domination_number),promising:class,122,1.1 random n=8..16,10,20,IvdBPGFBW,verified
+((nontrivial) ∧ (eulerian)) ⇒ triameter ≤ ((2 · roman_domination_number) + 2),promising:class,120,2 hand-picked families n<=19,10,13,IsooOSC@G,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ well_splitting_number ≤ (total_domination_number + 2),promising:class,115,1.1 random n=8..16,10,23,ItjuQHjGW,verified
+(((nontrivial) ∧ (subcubic)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ ((4 · power_domination_number) + -1),promising:class,114,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ triameter ≤ ((4 · slater) + 2),promising:class,102,2 hand-picked families n<=19,16,27,O}eCKI@_C?oA_@S??g??g,verified
+((nontrivial) ∧ (eulerian)) ⇒ ((2 · sub_total_domination_number) + -1) ≤ three_rainbow_domination_number,promising:class,101,1.1 random n=8..16,13,26,Lu`JOkk?O@cBCF,verified
+(((nontrivial) ∧ (claw_free)) ∧ (regular)) ⇒ (2 · radius) ≤ three_rainbow_domination_number,promising:class,98,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (claw_free)) ∧ (regular)) ⇒ radius ≤ ((1/2) · three_rainbow_domination_number),promising:class,98,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+((nontrivial) ∧ (cubic)) ⇒ three_rainbow_domination_number ≤ (2 · min_maximal_matching_number),promising:class,97,1.3 random n=8..16,16,24,OsPOoS_G?H_C?O?C_?o?J,verified
+((nontrivial) ∧ (cubic)) ⇒ ((1/2) · three_rainbow_domination_number) ≤ min_maximal_matching_number,promising:class,97,1.3 random n=8..16,16,24,OsPOoS_G?H_C?O?C_?o?J,verified
+(((nontrivial) ∧ (subcubic)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ ((2 · total_zero_forcing_number) + -2),promising:class,92,1.1 random n=8..16,11,10,JqG?gCG?G@?,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ (((2/3) · well_splitting_number) + (2/3)) ≤ average_degree,promising:class,92,1.1 random n=8..16,12,15,KpCpa?G?oC?D,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ well_splitting_number ≤ (((3/2) · average_degree) + -1),promising:class,92,1.1 random n=8..16,12,15,KpCpa?G?oC?D,verified
+(((nontrivial) ∧ (eulerian)) ∧ (triangle_free)) ⇒ two_rainbow_domination_number ≤ (2 · restrained_domination_number),promising:class,90,2 hand-picked families n<=19,16,18,OsaCA?_?W_@??B@??O??B,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ burning_number ≤ (((1/2) · restrained_domination_number) + 2),promising:class,89,3.11 mutate near-misses,12,14,KsOGX?@?W_A@,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ well_splitting_number ≤ ((2 · power_domination_number) + 1),promising:class,86,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ total_zero_forcing_number ≤ (annihilation_number + 1),promising:class,84,2 hand-picked families n<=19,14,20,MsaAADBG@?cBA?A?_,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (chordal)) ⇒ radius ≤ ((3/2) · slater),promising:class,84,1.1 random n=8..16,11,11,J`K?I?@AGc?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (connected)) ⇒ two_rainbow_domination_number ≤ (edge_cover_number + 1),promising:class,79,2 hand-picked families n<=19,12,14,K~`@?_G@?C?G,verified
+(((nontrivial) ∧ (planar)) ∧ (regular)) ⇒ sub_total_domination_number ≤ (outer_connected_domination_number + 1),promising:class,78,1.1 random n=8..16,16,24,OtP??KA?wP@@?@@?c?O_B,verified
+(((nontrivial) ∧ (bipartite)) ∧ (chordal)) ⇒ connected_zero_forcing_number ≤ ((2 · total_zero_forcing_number) + -3),promising:class,76,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(((nontrivial) ∧ (subcubic)) ∧ (tree)) ⇒ (((1/2) · connected_zero_forcing_number) + (3/2)) ≤ total_zero_forcing_number,trivial:subsumed,75,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(((nontrivial) ∧ (connected)) ∧ (cubic)) ⇒ three_rainbow_domination_number ≤ ((2 · residue) + 2),promising:class,74,1.1 random n=8..16,16,24,OtP_?CB?_B@AE?@?_AG?X,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ two_forcing_number ≤ (((18/11) · average_degree) + (-25/11)),promising:class,73,1.1 random n=8..16,11,31,J~~~wCB?wF_,verified
+(((nontrivial) ∧ (regular)) ∧ (triangle_free)) ⇒ (((1/8) · total_zero_forcing_number) + (3/4)) ≤ power_domination_number,promising:class,72,2 hand-picked families n<=19,14,49,MsaCC@~^r}Nw^o^o?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (regular)) ⇒ connected_zero_forcing_number ≤ (((5/4) · total_zero_forcing_number) + (-1/2)),promising:class,72,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (eulerian)) ∧ (regular)) ⇒ zero_forcing_number ≤ (((8/3) · two_forcing_number) + (-2/3)),promising:class,71,1.3 random n=8..16,15,30,N}{?GGC@_C_]CWGA_LG,verified
+((nontrivial) ∧ (eulerian)) ⇒ connected_zero_forcing_number ≤ (((5/4) · total_zero_forcing_number) + (-1/2)),promising:class,71,1.1 random n=8..16,16,30,OwCRagOC?ODQIC?I?GX?b,verified
+((nontrivial) ∧ (regular)) ⇒ connected_zero_forcing_number ≤ (((5/3) · total_zero_forcing_number) + (-4/3)),promising:class,71,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ connected_zero_forcing_number ≤ (((6/5) · total_zero_forcing_number) + (-2/5)),promising:class,71,3.14 mutate near-misses,11,15,JugOgGD?_C_,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ total_zero_forcing_number ≤ (edge_cover_number + 1),promising:class,69,2 hand-picked families n<=19,11,16,Js`AIKOCG`_,verified
+(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ positive_semidefinite_zero_forcing_number ≤ three_rainbow_domination_number,promising:class,67,2 hand-picked families n<=19,14,49,MsaCC@~^r}Nw^o^o?,verified
+((nontrivial) ∧ (claw_free)) ⇒ two_rainbow_domination_number ≤ (((5/7) · double_roman_domination_number) + (6/7)),promising:class,64,1.1 random n=8..16,10,16,I~?gW_AHg,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ total_zero_forcing_number ≤ zero_forcing_number,promising:class,56,1.1 random n=8..16,16,24,OsP@@WOC?C?QBG?I?B??J,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (connected)) ⇒ three_rainbow_domination_number ≤ ((2 · independence_number) + 1),promising:class,52,2 hand-picked families n<=19,12,15,KsdAACC@H?C@,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ (((1/2) · power_domination_number) + 2) ≤ burning_number,promising:class,52,3.10 mutate near-misses,14,21,Ms?GOOE?WMM?S?GC_,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ power_domination_number ≤ ((2 · burning_number) + -4),promising:class,52,3.10 mutate near-misses,14,21,Ms?GOOE?WMM?S?GC_,verified
+((nontrivial) ∧ (planar)) ⇒ vertex_clique_cover_number ≤ (2 · residue),promising:class,51,1.1 random n=8..16,12,21,K{aAbC]GHA?W,verified
+(((nontrivial) ∧ (chordal)) ∧ (claw_free)) ⇒ connected_zero_forcing_number ≤ ((4 · total_zero_forcing_number) + -6),trivial:decorative,51,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (eulerian)) ⇒ well_splitting_number ≤ (((3/2) · minimum_degree) + 1),promising:class,51,1.1 random n=8..16,10,21,I|`RHX`Sg,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ two_rainbow_domination_number ≤ (min_maximal_matching_number + 2),promising:class,48,1.1 random n=8..16,16,24,OsTG?CA?gA_KGA?@c_?_B,verified
+(((nontrivial) ∧ (subcubic)) ∧ (tree)) ⇒ matching_number ≤ total_domination_number,promising:class,46,1.1 random n=8..16,10,9,Ih?GQ?A?o,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ well_splitting_number ≤ (power_domination_number + 2),promising:class,46,2 hand-picked families n<=19,16,24,OsP@P?BA?Ga_?B?K??Wa@,verified
+(nontrivial) ⇒ diameter ≤ three_rainbow_domination_number,promising:universal,45,2 hand-picked families n<=19,11,12,JqO?x?_??B_,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ (minimum_degree + -1) ≤ well_splitting_number,promising:class,44,2 hand-picked families n<=19,11,24,J|uCKED]?N?,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ two_rainbow_domination_number ≤ (2 · burning_number),promising:class,43,1.1 random n=8..16,14,21,MsPG@CA@gADCCACA_,verified
+((nontrivial) ∧ (K_4_free)) ⇒ positive_semidefinite_zero_forcing_number ≤ (2 · independence_number),promising:class,43,1.2 random n=8..16,11,29,Jsfha\QZjb?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (connected)) ⇒ outer_connected_domination_number ≤ (three_rainbow_domination_number + -1),promising:class,42,1.1 random n=8..16,12,15,KyS_?CB?gAAA,verified
+(((nontrivial) ∧ (claw_free)) ∧ (connected)) ⇒ power_domination_number ≤ (2 · well_splitting_number),promising:class,41,1.2 random n=8..16,12,15,K}GOOSC?G?_B,verified
+((nontrivial) ∧ (connected)) ⇒ outer_connected_domination_number ≤ ((3 · residue) + -2),promising:class,41,2 hand-picked families n<=19,13,24,L~{GGC@?G@_F?N,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ (((1/2) · three_rainbow_domination_number) + (-1/2)) ≤ residue,promising:class,40,2 hand-picked families n<=19,18,27,Q}eCI`?OH?C@?O?Oa??_@A??G?G,verified
+(((nontrivial) ∧ (bipartite)) ∧ (chordal)) ⇒ (((5/2) · power_domination_number) + (-3/2)) ≤ connected_zero_forcing_number,trivial:decorative,40,1.1 random n=8..16,12,11,KsaAA?_G?O@?,verified
+((nontrivial) ∧ (planar)) ⇒ diameter ≤ ((2 · sub_total_domination_number) + 1),promising:class,38,1.1 random n=8..16,11,13,J`Kw?S?@I@?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (connected)) ⇒ total_zero_forcing_number ≤ (((6/5) · zero_forcing_number) + (4/5)),promising:class,38,1.2 random n=8..16,11,13,Jj?GGK_C?E_,verified
+((nontrivial) ∧ (connected)) ⇒ two_forcing_number ≤ (((13/14) · zero_forcing_number) + (1/14)),promising:class,38,2 hand-picked families n<=19,18,17,QsaCCA?_C?O?_?_?O?C??_?A???,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ zero_forcing_number ≤ (edge_cover_number + 1),promising:class,37,2 hand-picked families n<=19,14,22,Ms`AIK_GH@a?C@C@_,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ (2 · slater) ≤ vertex_cover_number,promising:class,36,1.2 random n=8..16,14,21,MsT_P_C?g?_D?a?P_,verified
+(((nontrivial) ∧ (chordal)) ∧ (connected)) ⇒ zero_forcing_number ≤ (two_forcing_number + 4),promising:class,35,1.1 random n=8..16,12,21,K{e[ce?_K@OC,verified
+((nontrivial) ∧ (cubic)) ⇒ well_splitting_number ≤ ((2 · power_domination_number) + 1),promising:class,35,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+((nontrivial) ∧ (chordal)) ⇒ (((1/4) · radius) + (3/4)) ≤ average_shortest_path_length,promising:class,35,1.1 random n=8..16,10,35,Ij\zz|~Fw,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ well_splitting_number ≤ ((2 · minimum_degree) + 1),promising:class,34,1.1 random n=8..16,11,15,JsP@P_QAGA_,verified
+(((nontrivial) ∧ (chordal)) ∧ (subcubic)) ⇒ radius ≤ ((3/2) · slater),promising:class,33,1.1 random n=8..16,11,11,J`K?I?@AGc?,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ three_rainbow_domination_number ≤ ((2 · independence_number) + 1),promising:class,33,2 hand-picked families n<=19,12,16,KsdaACC@H?C@,verified
+(((nontrivial) ∧ (eulerian)) ∧ (regular)) ⇒ chromatic_number ≤ (clique_number + 1),promising:class,32,1.1 random n=8..16,13,65,L~~l]~vvlvnz\~,verified
+((nontrivial) ∧ (claw_free)) ⇒ two_rainbow_domination_number ≤ ((4 · diameter) + -2),promising:class,32,2 hand-picked families n<=19,17,31,P~~{A@@G@?a?C@A?@?GG?@?C,verified
+((nontrivial) ∧ (chordal)) ⇒ power_domination_number ≤ ((2 · average_shortest_path_length) + -1),promising:class,32,1.1 random n=8..16,10,13,I~P@@COC?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cograph)) ⇒ average_shortest_path_length ≤ (((4/9) · diameter) + (5/9)),promising:class,32,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cograph)) ⇒ average_shortest_path_length ≤ (((4/9) · residue) + (5/9)),promising:class,32,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cograph)) ⇒ average_shortest_path_length ≤ (((4/9) · vertex_clique_cover_number) + (5/9)),promising:class,32,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cograph)) ⇒ average_shortest_path_length ≤ (((4/9) · independence_number) + (5/9)),promising:class,32,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+(((nontrivial) ∧ (planar)) ∧ (triangle_free)) ⇒ total_zero_forcing_number ≤ (2 · residue),promising:class,31,2 hand-picked families n<=19,11,16,Js`bB?WE?o?,verified
+(((nontrivial) ∧ (connected)) ∧ (cubic)) ⇒ two_rainbow_domination_number ≤ (((3/2) · outer_connected_domination_number) + (3/2)),promising:class,31,1.1 random n=8..16,16,24,OsP?OSAHP@?@?@D@A?O@D,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ clique_number ≤ (3 · well_splitting_number),promising:class,30,2 hand-picked families n<=19,11,20,J~eCKM@W?K?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cograph)) ⇒ (((2/11) · burning_number) + (7/11)) ≤ average_shortest_path_length,promising:class,30,3.11 mutate near-misses,13,64,L~~~UnVyx~f~N~,verified
+(((nontrivial) ∧ (chordal)) ∧ (cograph)) ⇒ (((1/15) · outer_connected_domination_number) + (14/15)) ≤ average_shortest_path_length,promising:class,30,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(((nontrivial) ∧ (claw_free)) ∧ (regular)) ⇒ independence_number ≤ (((4/7) · double_roman_domination_number) + (-2/7)),promising:class,30,2 hand-picked families n<=19,15,30,N{t`GKB?W@_B?BC@b?W,verified
+((nontrivial) ∧ (claw_free)) ⇒ independence_number ≤ (((7/3) · residue) + (-4/3)),promising:class,30,1.1 random n=8..16,14,46,M~{OxkVWQSdZG\Aj_,verified
+((nontrivial) ∧ (triangle_free)) ⇒ diameter ≤ (outer_connected_domination_number + 2),promising:class,29,2 hand-picked families n<=19,10,11,I`WOoGE?O,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (connected)) ⇒ well_splitting_number ≤ (2 · independence_number),promising:class,29,1.4 random n=8..16,11,30,JteIh[uUZX_,verified
+((nontrivial) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ ((4 · power_domination_number) + -1),promising:class,29,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ well_splitting_number ≤ ((3 · clique_number) + -3),promising:class,29,1.1 random n=8..16,13,21,Ls`GGStCP_E?E?,verified
+((nontrivial) ∧ (eulerian)) ⇒ two_rainbow_domination_number ≤ (edge_cover_number + 1),promising:class,28,2 hand-picked families n<=19,12,16,KsdaACC@H?C@,verified
+((nontrivial) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ ((2 · total_zero_forcing_number) + -3),promising:class,28,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ connected_zero_forcing_number ≤ ((3 · zero_forcing_number) + -6),promising:class,28,1.1 random n=8..16,16,24,OtPX??@?OB?DA_?c??W?h,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ positive_semidefinite_zero_forcing_number ≤ (min_maximal_matching_number + 2),promising:class,28,1.3 random n=8..16,13,19,LsicdB?OA?c?G@,verified
+(nontrivial) ⇒ ((2 · power_domination_number) + -2) ≤ triameter,promising:universal,28,2 hand-picked families n<=19,18,27,Q~~{C@?O@?C?C?C?@??O?@??C??,verified
+(((nontrivial) ∧ (claw_free)) ∧ (subcubic)) ⇒ edge_cover_number ≤ (((25/17) · sub_total_domination_number) + (10/17)),promising:class,28,3.2 mutate near-misses,15,17,Nx?GWC??G?_G?@C?_@W,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ well_splitting_number ≤ (2 · clique_number),promising:class,27,1.4 random n=8..16,14,21,MsP`?cWA?G_P?[?@_,verified
+((nontrivial) ∧ (claw_free)) ⇒ radius ≤ (sub_total_domination_number + 1),promising:class,26,2 hand-picked families n<=19,13,18,L~{GGC@?G?_@?@,verified
+((nontrivial) ∧ (chordal)) ⇒ zero_forcing_number ≤ (((5/4) · two_forcing_number) + (15/4)),promising:class,26,1.1 random n=8..16,12,21,K{e[ce?_K@OC,verified
+(((nontrivial) ∧ (planar)) ∧ (regular)) ⇒ two_rainbow_domination_number ≤ (((4/3) · total_domination_number) + (2/3)),promising:class,25,2 hand-picked families n<=19,18,27,QsPOOWA?o@?E?A?BC?O?E??Ko?G,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ well_splitting_number ≤ (minimum_degree + 2),promising:class,24,3.8 mutate near-misses,12,27,KvqcYooGPa_y,verified
+((nontrivial) ∧ (claw_free)) ⇒ vertex_clique_cover_number ≤ (3 · radius),promising:class,23,1.1 random n=8..16,13,18,L~`@@CbC?C?G?G,verified
+(((nontrivial) ∧ (subcubic)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ (independence_number + 1),promising:class,22,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+((nontrivial) ∧ (K_4_free)) ⇒ diameter ≤ ((2 · sub_total_domination_number) + 1),promising:class,22,1.4 random n=8..16,10,12,IurA@?A?O,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ (domination_number + 2),promising:class,21,1.1 random n=8..16,16,24,OsToPCA??@_A?S?B??o@B,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (regular)) ⇒ min_maximal_matching_number ≤ three_rainbow_domination_number,promising:class,21,2 hand-picked families n<=19,14,49,MsaCC@~^r}Nw^o^o?,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ radius ≤ (((1/2) · two_rainbow_domination_number) + 1),promising:class,21,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ well_splitting_number ≤ ((4/3) · maximum_degree),promising:class,21,1.4 random n=8..16,16,23,OsP`?cAA?O?H?D@KA@?@C,verified
+((nontrivial) ∧ (K_4_free)) ⇒ (((5/2) · chromatic_number) + -5) ≤ triameter,promising:class,21,3.15 mutate near-misses,12,32,K}mpGTQFwIdF,verified
+((nontrivial) ∧ (claw_free)) ⇒ three_rainbow_domination_number ≤ ((3 · radius) + 2),promising:class,20,1.1 random n=8..16,11,14,Jj?Gwc_GGA?,verified
+(((nontrivial) ∧ (cograph)) ∧ (eulerian)) ⇒ vertex_clique_cover_number ≤ ((3 · triameter) + -8),promising:class,20,2 hand-picked families n<=19,13,23,LsaCCA?_C?O?~~,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ well_splitting_number ≤ 4,promising:class,19,2 hand-picked families n<=19,16,24,OsP@P?BA?Ga_?B?K??Wa@,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ (2 · slater) ≤ maximum_degree,promising:class,19,1.4 random n=8..16,12,19,KwCW_k?GhD_g,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ ((3/4) · well_splitting_number) ≤ average_degree,promising:class,19,2 hand-picked families n<=19,16,24,OsP@P?BA?Ga_?B?K??Wa@,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number ≤ ((2 · burning_number) + -1),promising:class,19,1.1 random n=8..16,14,21,MtPoOOA?_A_G?J?L?,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ ((3/4) · well_splitting_number) ≤ minimum_degree,promising:class,19,2 hand-picked families n<=19,16,24,OsP@P?BA?Ga_?B?K??Wa@,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ ((3/4) · well_splitting_number) ≤ maximum_degree,promising:class,19,2 hand-picked families n<=19,16,24,OsP@P?BA?Ga_?B?K??Wa@,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ (((2/7) · radius) + (5/7)) ≤ average_shortest_path_length,promising:class,19,1.1 random n=8..16,10,36,Iz[Zz|~^w,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ well_splitting_number ≤ (radius + 2),promising:class,18,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+((nontrivial) ∧ (subcubic)) ⇒ three_rainbow_domination_number ≤ ((7/2) · slater),promising:class,18,1.2 random n=8..16,12,12,K`?I?C@D?G_D,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ well_splitting_number ≤ (((1/2) · radius) + (5/2)),promising:class,18,2 hand-picked families n<=19,16,24,OsP@P?BA?Ga_?B?K??Wa@,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ connected_zero_forcing_number ≤ (3 · slater),promising:class,17,1.4 random n=8..16,10,13,IwCW?CbHG,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ vertex_clique_cover_number ≤ (triameter + -2),promising:class,17,2 hand-picked families n<=19,16,24,OsP@P?BA?Ga_?B?K??Wa@,verified
+((nontrivial) ∧ (planar)) ⇒ triameter ≤ ((4 · sub_total_domination_number) + 4),promising:class,17,1.1 random n=8..16,11,13,J`Kw?S?@I@?,verified
+((nontrivial) ∧ (cubic)) ⇒ radius ≤ (((2/3) · two_rainbow_domination_number) + (1/3)),promising:class,17,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (regular)) ⇒ min_maximal_matching_number ≤ ((4 · radius) + -1),promising:class,17,2 hand-picked families n<=19,16,64,OsaCCA?^z~N{^w^wN{B~?,verified
+(((nontrivial) ∧ (connected)) ∧ (regular)) ⇒ vertex_clique_cover_number ≤ (((4/3) · min_maximal_matching_number) + 1),promising:class,17,1.1 random n=8..16,15,15,Nq?GOG@GG??@CA?@?OG,verified
+(((nontrivial) ∧ (eulerian)) ∧ (triangle_free)) ⇒ well_splitting_number ≤ independence_number,promising:class,16,1.1 random n=8..16,10,20,Is`JqOtLO,verified
+(((nontrivial) ∧ (claw_free)) ∧ (connected)) ⇒ well_splitting_number ≤ (two_forcing_number + 3),promising:class,16,1.1 random n=8..16,14,31,M~PIZ[G@@I_Q?hCD?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cubic)) ⇒ two_rainbow_domination_number ≤ ((3/4) · three_rainbow_domination_number),promising:class,16,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (claw_free)) ∧ (subcubic)) ⇒ outer_connected_domination_number ≤ (2 · radius),promising:class,15,1.1 random n=8..16,10,11,I`CWACCOW,verified
+((nontrivial) ∧ (eulerian)) ⇒ well_splitting_number ≤ (two_forcing_number + 3),promising:class,15,1.1 random n=8..16,12,35,K~zfz`?OY{do,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (subcubic)) ⇒ ((2 · positive_semidefinite_zero_forcing_number) + -2) ≤ triameter,promising:class,15,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(((nontrivial) ∧ (bipartite)) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (vertex_clique_cover_number + 1),promising:class,14,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+((nontrivial) ∧ (cubic)) ⇒ well_splitting_number ≤ (radius + 2),promising:class,14,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ connected_zero_forcing_number ≤ (3 · radius),promising:class,14,1.4 random n=8..16,10,13,IwCW?CbHG,verified
+(((nontrivial) ∧ (bipartite)) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (edge_cover_number + 1),promising:class,14,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(((nontrivial) ∧ (planar)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ (annihilation_number + 1),promising:class,14,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+((nontrivial) ∧ (eulerian)) ⇒ chromatic_number ≤ ((3/2) · average_degree),promising:class,14,2 hand-picked families n<=19,10,16,I~}C?G@?g,verified
+(((nontrivial) ∧ (claw_free)) ∧ (planar)) ⇒ triameter ≤ ((4 · sub_total_domination_number) + 3),promising:class,14,1.1 random n=8..16,10,15,IgCxWSJ?G,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (cubic)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((1/2) · triameter) + 1),trivial:subsumed,14,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ zero_forcing_number ≤ (((4/5) · annihilation_number) + 2),promising:class,14,1.4 random n=8..16,13,22,LsaCCA?_C?O?^~,verified
+(((nontrivial) ∧ (claw_free)) ∧ (regular)) ⇒ independence_number ≤ (((7/4) · restrained_domination_number) + (-1/2)),promising:class,14,2 hand-picked families n<=19,15,30,N{t`GKB?W@_B?BC@b?W,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ two_rainbow_domination_number ≤ (((11/3) · radius) + (-2/3)),promising:class,14,3.14 mutate near-misses,11,15,JugOgGD?_C_,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ positive_semidefinite_zero_forcing_number ≤ (radius + 2),promising:class,13,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(((nontrivial) ∧ (subcubic)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ (2 · residue),promising:class,13,1.1 random n=8..16,13,12,Lq?W@CA?G?_A@?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ ((2 · zero_forcing_number) + -3),promising:class,13,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (claw_free)) ∧ (subcubic)) ⇒ vertex_clique_cover_number ≤ (((4/3) · residue) + 1),promising:class,13,1.1 random n=8..16,15,15,Nq?GOG@GG??@CA?@?OG,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ (((4/3) · total_zero_forcing_number) + -1),promising:class,13,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ (((4/3) · total_domination_number) + (1/3)),promising:class,13,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ burning_number ≤ (((1/4) · sub_total_domination_number) + (11/4)),promising:class,13,2 hand-picked families n<=19,16,32,O{t`GKB?W@_B?B?@a?WoB,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ diameter ≤ (((43/15) · slater) + (4/15)),promising:class,13,1.1 random n=8..16,11,11,J`K?I?@AGc?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cubic)) ⇒ power_domination_number ≤ (((2/3) · total_domination_number) + (-1/3)),promising:class,13,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+((nontrivial) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ (edge_cover_number + 1),promising:class,12,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (planar)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number ≤ (4 · two_forcing_number),promising:class,12,1.1 random n=8..16,11,16,JsPGx?_?WB_,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (eulerian)) ⇒ well_splitting_number ≤ (2 · two_rainbow_domination_number),promising:class,12,3.1 mutate near-misses,17,79,P}rEEB?oE?N~^}^}N~B~o^}?,verified
+(((nontrivial) ∧ (chordal)) ∧ (connected)) ⇒ positive_semidefinite_zero_forcing_number ≤ (two_forcing_number + 4),promising:class,12,1.1 random n=8..16,12,22,K{e[ce?_K@OD,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ positive_semidefinite_zero_forcing_number ≤ (minimum_degree + 4),promising:class,12,1.1 random n=8..16,10,16,IwCXw?bGg,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ well_splitting_number ≤ (((1/2) · triameter) + 1),promising:class,12,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(((nontrivial) ∧ (claw_free)) ∧ (subcubic)) ⇒ vertex_clique_cover_number ≤ (radius + 2),promising:class,11,1.2 random n=8..16,11,12,Jj?GGkA?@?_,verified
+((nontrivial) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (2 · total_domination_number),promising:class,11,1.2 random n=8..16,16,15,OoCO_P@O???@?CG@??_?_,verified
+(((nontrivial) ∧ (bipartite)) ∧ (planar)) ⇒ zero_forcing_number ≤ (two_forcing_number + 4),promising:class,11,1.2 random n=8..16,16,16,Oi?GOOO@GG?O?o?G??_?G,verified
+(((nontrivial) ∧ (claw_free)) ∧ (regular)) ⇒ three_rainbow_domination_number ≤ (((5/2) · outer_connected_domination_number) + 1),promising:class,11,2 hand-picked families n<=19,15,30,N{t`GKB?W@_B?BC@b?W,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cubic)) ⇒ burning_number ≤ (((2/3) · radius) + (5/3)),promising:class,11,3.3 mutate near-misses,14,21,Mt@GOTC?G?_BCBGo?,verified
+(((nontrivial) ∧ (subcubic)) ∧ (tree)) ⇒ power_domination_number ≤ (((1/3) · restrained_domination_number) + (2/3)),promising:class,11,2 hand-picked families n<=19,15,14,NqO`?_OA?O?_@??_?O?,verified
+((nontrivial) ∧ (chordal)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((5/4) · two_forcing_number) + (15/4)),promising:class,11,1.1 random n=8..16,12,22,K{e[ce?_K@OD,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cubic)) ⇒ (((3/2) · burning_number) + (-5/2)) ≤ radius,promising:class,11,3.3 mutate near-misses,14,21,Mt@GOTC?G?_BCBGo?,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (cubic)) ⇒ triameter ≤ (((16/5) · independence_number) + (-7/5)),promising:class,11,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+(nontrivial) ⇒ min_maximal_matching_number ≤ (((1/3) · three_rainbow_domination_number) + 6),promising:universal,11,2 hand-picked families n<=19,17,70,PsaCD~]zfk^O~??^noJ{A?^k,verified
+(((nontrivial) ∧ (bipartite)) ∧ (subcubic)) ⇒ zero_forcing_number ≤ (2 · radius),promising:class,10,2 hand-picked families n<=19,15,18,NsO`?_OA?O?o@_?W?K?,verified
+((nontrivial) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (3 · slater),promising:class,10,1.2 random n=8..16,16,15,OoCO_P@O???@?CG@??_?_,verified
+(((nontrivial) ∧ (subcubic)) ∧ (triangle_free)) ⇒ zero_forcing_number ≤ (power_domination_number + 4),promising:class,10,2 hand-picked families n<=19,16,21,OsP?WW_G?@_EC?C???W?E,verified
+(((nontrivial) ∧ (bipartite)) ∧ (planar)) ⇒ positive_semidefinite_zero_forcing_number ≤ (4 · two_forcing_number),promising:class,10,2 hand-picked families n<=19,11,16,Js`b?KWE?@_,verified
+(((nontrivial) ∧ (bipartite)) ∧ (cubic)) ⇒ well_splitting_number ≤ ((2 · burning_number) + -2),promising:class,10,1.1 random n=8..16,14,21,MsT?PCA?X??d@ACC_,verified
+(((nontrivial) ∧ (bipartite)) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (((3/2) · total_domination_number) + 1),promising:class,10,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(((nontrivial) ∧ (eulerian)) ∧ (triangle_free)) ⇒ outer_connected_domination_number ≤ ((3 · restrained_domination_number) + -2),promising:class,10,3.1 mutate near-misses,10,12,IpC_IS_?W,verified
+((nontrivial) ∧ (cograph)) ⇒ vertex_clique_cover_number ≤ (((7/9) · connected_zero_forcing_number) + (26/9)),promising:class,10,1.1 random n=8..16,10,13,I}PII@?O?,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (subcubic)) ⇒ three_rainbow_domination_number ≤ (((20/9) · sub_total_domination_number) + (4/3)),promising:class,10,3.1 mutate near-misses,15,16,N`G?W?PO_??@?A?B`?_,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ three_rainbow_domination_number ≤ (((20/9) · sub_total_domination_number) + (4/3)),promising:class,10,3.1 mutate near-misses,15,16,N`G?W?PO_??@?A?B`?_,verified
+((nontrivial) ∧ (planar)) ⇒ (((6/5) · positive_semidefinite_zero_forcing_number) + (-6/5)) ≤ triameter,promising:class,10,1.1 random n=8..16,11,22,J~rKCEB_cC_,verified
+((nontrivial) ∧ (triangle_free)) ⇒ positive_semidefinite_zero_forcing_number ≤ (two_forcing_number + 4),promising:class,9,1.2 random n=8..16,16,28,Os`YB?gCo_@@@M?@_OG@G,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ vertex_clique_cover_number ≤ ((2 · radius) + 1),promising:class,9,1.1 random n=8..16,16,24,OsP?POC@@@_O?oC@A?o@a,verified
+((nontrivial) ∧ (subcubic)) ⇒ vertex_clique_cover_number ≤ ((3 · burning_number) + -2),promising:class,9,1.1 random n=8..16,12,11,KqOO`?_@?C?O,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ two_forcing_number ≤ (((9/11) · annihilation_number) + (6/11)),promising:class,9,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(((nontrivial) ∧ (planar)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ (((5/4) · edge_cover_number) + (-1/4)),promising:class,9,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(((nontrivial) ∧ (planar)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ (((5/4) · vertex_clique_cover_number) + (-1/4)),promising:class,9,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(((nontrivial) ∧ (planar)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ (((5/4) · independence_number) + (-1/4)),promising:class,9,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(((nontrivial) ∧ (planar)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ (2 · residue),promising:class,8,1.1 random n=8..16,13,12,Lq?W@CA?G?_A@?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (planar)) ⇒ connected_zero_forcing_number ≤ (3 · sub_total_domination_number),promising:class,8,1.1 random n=8..16,10,17,I~CWWCB?w,verified
+(((nontrivial) ∧ (claw_free)) ∧ (planar)) ⇒ radius ≤ ((3/2) · sub_total_domination_number),promising:class,8,3.10 mutate near-misses,16,20,O~wGGC@?G?_@?@??_?G?@,verified
+((nontrivial) ∧ (connected)) ⇒ two_forcing_number ≤ (maximum_degree + 2),promising:class,8,2 hand-picked families n<=19,14,49,MsaCC@~^r}Nw^o^o?,verified
+((nontrivial) ∧ (K_4_free)) ⇒ triameter ≤ ((4 · sub_total_domination_number) + 4),promising:class,8,1.1 random n=8..16,10,12,Ive@?_@?G,verified
+(((nontrivial) ∧ (chordal)) ∧ (claw_free)) ⇒ triameter ≤ ((2 · outer_connected_domination_number) + 7),promising:class,8,3.3 mutate near-misses,10,13,I|OOOGD?W,verified
+(((nontrivial) ∧ (bipartite)) ∧ (cubic)) ⇒ well_splitting_number ≤ (((1/2) · restrained_domination_number) + 3),promising:class,8,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ zero_forcing_number ≤ (((2/3) · zero_adjacency_eigenvalues_count) + 6),promising:class,8,3.12 mutate near-misses,16,23,Ou[?GKC?o@?D?B?C_?@?B,verified
+((nontrivial) ∧ (cubic)) ⇒ radius ≤ (((3/5) · matching_number) + (3/5)),promising:class,8,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ two_forcing_number ≤ (((5/8) · independence_number) + (7/4)),promising:class,8,2 hand-picked families n<=19,11,24,J|uCKED]?N?,verified
+(((nontrivial) ∧ (cograph)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ (((1/2) · minimum_degree) + 4),promising:class,8,2 hand-picked families n<=19,13,18,L{eCKA@_C?o?_@,verified
+(((nontrivial) ∧ (subcubic)) ∧ (triangle_free)) ⇒ zero_forcing_number ≤ (radius + 3),promising:class,7,2 hand-picked families n<=19,15,18,NsO`?_OA?O?o@_?W?K?,verified
+((nontrivial) ∧ (subcubic)) ⇒ outer_connected_domination_number ≤ (2 · total_domination_number),promising:class,7,1.1 random n=8..16,16,15,OoCO_?@@O@?CGCA?@?@??,verified
+((nontrivial) ∧ (subcubic)) ⇒ diameter ≤ (3 · slater),promising:class,7,3.2 mutate near-misses,15,16,N}CGGC@?G?_@?@??_?G,verified
+(((nontrivial) ∧ (eulerian)) ∧ (triangle_free)) ⇒ total_zero_forcing_number ≤ (triameter + 4),promising:class,7,2 hand-picked families n<=19,14,24,MsaCCA?_C?O?_?^~_,verified
+(((nontrivial) ∧ (subcubic)) ∧ (triangle_free)) ⇒ three_rainbow_domination_number ≤ ((5/2) · sub_total_domination_number),promising:class,7,3.4 mutate near-misses,15,15,N`P??C@D?@@??@AE?_?,verified
+(((nontrivial) ∧ (subcubic)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ ((4/3) · independence_number),promising:class,7,1.1 random n=8..16,12,11,KqGGO_@?G?_A,verified
+((nontrivial) ∧ (claw_free)) ⇒ three_rainbow_domination_number ≤ ((2 · outer_connected_domination_number) + 3),promising:class,7,1.1 random n=8..16,12,21,KtPH_cR@?G_f,verified
+(((nontrivial) ∧ (claw_free)) ∧ (connected)) ⇒ zero_forcing_number ≤ (maximum_degree + 3),promising:class,7,2 hand-picked families n<=19,14,43,M~~~wC@?WB_N?^?^_,verified
+(((nontrivial) ∧ (planar)) ∧ (triangle_free)) ⇒ triameter ≤ ((2 · outer_connected_domination_number) + 6),promising:class,7,1.2 random n=8..16,12,13,KqO`O_C@_@@?,verified
+((nontrivial) ∧ (claw_free)) ⇒ triameter ≤ ((2 · three_rainbow_domination_number) + 1),promising:class,7,2 hand-picked families n<=19,11,14,JqSWH?`?W?_,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ ((3 · well_splitting_number) + -2),promising:class,7,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ zero_forcing_number ≤ (((2/3) · edge_cover_number) + 2),promising:class,7,3.10 mutate near-misses,14,21,Ms?GOOE?WMM?S?GC_,verified
+(((nontrivial) ∧ (chordal)) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (((5/2) · sub_total_domination_number) + -1),promising:class,7,3.15 mutate near-misses,18,19,QiGGGCB?W?_@?@??_?G?@??C??O,verified
+((nontrivial) ∧ (connected)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((1/4) · size) + (9/4)),promising:class,7,1.2 random n=8..16,11,18,JwCWx?`GwC_,verified
+(((nontrivial) ∧ (connected)) ∧ (triangle_free)) ⇒ well_splitting_number ≤ (((3/16) · size) + (7/4)),promising:class,7,1.1 random n=8..16,11,22,Js`Ba_lN?]?,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ vertex_clique_cover_number ≤ (((4/3) · min_maximal_matching_number) + 1),promising:class,7,1.1 random n=8..16,16,24,OsP?@CAE_J@?C@G@?_O@B,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ well_splitting_number ≤ (power_domination_number + 3),promising:class,6,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+((nontrivial) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ (zero_forcing_number + 2),promising:class,6,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ positive_semidefinite_zero_forcing_number ≤ (clique_number + 4),promising:class,6,2 hand-picked families n<=19,13,24,L~aK[A@_[?O@_B,verified
+((nontrivial) ∧ (connected)) ⇒ well_splitting_number ≤ (two_forcing_number + 4),trivial:decorative,6,1.1 random n=8..16,15,28,N`Ka_CQ?i?HBCY@SBD?,verified
+(((nontrivial) ∧ (chordal)) ∧ (connected)) ⇒ zero_forcing_number ≤ (maximum_degree + 3),promising:class,6,1.1 random n=8..16,16,15,OsPA@?_G?_A??@??_?O?C,verified
+(((nontrivial) ∧ (subcubic)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ ((7/2) · power_domination_number),promising:class,6,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(((nontrivial) ∧ (eulerian)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ ((5/3) · triameter),promising:class,6,2 hand-picked families n<=19,14,24,MsaCCA?_C?O?_?^~_,verified
+(((nontrivial) ∧ (bipartite)) ∧ (eulerian)) ⇒ total_zero_forcing_number ≤ ((5/3) · triameter),promising:class,6,2 hand-picked families n<=19,14,24,MsaCCA?_C?O?_?^~_,verified
+(((nontrivial) ∧ (bipartite)) ∧ (eulerian)) ⇒ zero_forcing_number ≤ ((5/3) · triameter),promising:class,6,2 hand-picked families n<=19,14,24,MsaCCA?_C?O?_?^~_,verified
+(((nontrivial) ∧ (bipartite)) ∧ (cubic)) ⇒ vertex_clique_cover_number ≤ ((3 · burning_number) + -3),promising:class,6,1.1 random n=8..16,14,21,MsPOWOA?G@CHKC?U?,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ triameter ≤ (((4/3) · vertex_clique_cover_number) + 2),promising:class,6,1.1 random n=8..16,14,21,MsT_?Cq?_A_IB??B_,verified
+(((nontrivial) ∧ (chordal)) ∧ (subcubic)) ⇒ outer_connected_domination_number ≤ (((1/2) · triameter) + 1),promising:class,6,1.1 random n=8..16,13,12,LsP@@?A?_A?GC?,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ zero_forcing_number ≤ ((5/4) · maximum_degree),promising:class,6,1.3 random n=8..16,11,23,J~{?GKFBwO_,verified
+(((nontrivial) ∧ (eulerian)) ∧ (triangle_free)) ⇒ (((1/6) · chromatic_number) + 1) ≤ average_shortest_path_length,promising:class,6,1.3 random n=8..16,12,24,Ks`QQ_KJPdC[,verified
+(((nontrivial) ∧ (regular)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((2/3) · outer_connected_domination_number) + 3),promising:class,6,1.1 random n=8..16,16,24,O{WOWgA?G@_A?Q??_?g?J,verified
+((nontrivial) ∧ (tree)) ⇒ zero_forcing_number ≤ ((2 · maximum_degree) + -1),promising:class,6,1.1 random n=8..16,16,15,OsPA@?_G?_A??@??_?O?C,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ double_roman_domination_number ≤ (((5/3) · roman_domination_number) + (1/3)),promising:class,6,2 hand-picked families n<=19,16,24,O{iCKAA_C?o?_AK??W??W,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ well_splitting_number ≤ (((2/5) · vertex_cover_number) + (12/5)),promising:class,6,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ total_zero_forcing_number ≤ (((8/9) · zero_forcing_number) + (14/9)),promising:class,6,1.3 random n=8..16,13,19,LsicdB?OA?c?G@,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((3/4) · outer_connected_domination_number) + (11/4)),promising:class,6,1.1 random n=8..16,16,24,O{WOWgA?G@_A?Q??_?g?J,verified
+(((nontrivial) ∧ (bipartite)) ∧ (cubic)) ⇒ well_splitting_number ≤ (((2/15) · size) + (12/5)),promising:class,6,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+((nontrivial) ∧ (tree)) ⇒ (((1/2) · zero_forcing_number) + (1/2)) ≤ maximum_degree,promising:class,6,1.1 random n=8..16,16,15,OsPA@?_G?_A??@??_?O?C,verified
+((nontrivial) ∧ (K_4_free)) ⇒ min_maximal_matching_number ≤ (((7/6) · triameter) + 1),promising:class,6,2 hand-picked families n<=19,18,81,QsaCCA?_B~n}^{^{N}B~_^{@~o?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ (((2/3) · edge_cover_number) + (4/3)),promising:class,6,1.1 random n=8..16,15,90,N~n^~nlzm~~n}}^|f~w,verified
+((nontrivial) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (total_domination_number + 4),promising:class,5,1.1 random n=8..16,13,12,Lq?W@CA?G?_A@?,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ connected_zero_forcing_number ≤ (outer_connected_domination_number + 4),promising:class,5,2 hand-picked families n<=19,13,17,LxCWGCB?W?_@?B,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ double_roman_domination_number ≤ (4 · radius),promising:class,5,1.1 random n=8..16,16,24,OsT?OCA?OA_FG?H?__O`@,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ radius ≤ (3 · well_splitting_number),promising:class,5,1.1 random n=8..16,16,24,OuO?GKC?o@?D?B?Cd?Ho?,verified
+((nontrivial) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (slater + 6),promising:class,5,1.1 random n=8..16,13,12,Lq?W@CA?G?_A@?,verified
+((nontrivial) ∧ (eulerian)) ⇒ vertex_clique_cover_number ≤ (triameter + 4),promising:class,5,2 hand-picked families n<=19,13,23,LsaCCA?_C?O?~~,verified
+(((nontrivial) ∧ (cubic)) ∧ (triangle_free)) ⇒ vertex_clique_cover_number ≤ ((2 · power_domination_number) + 3),promising:class,5,1.1 random n=8..16,16,24,OsP?POC@@@_O?oC@A?o@a,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (eulerian)) ⇒ positive_semidefinite_zero_forcing_number ≤ (minimum_degree + 4),promising:class,5,1.2 random n=8..16,14,37,M|aTYpIVbMCFC?B__,verified
+((nontrivial) ∧ (planar)) ⇒ zero_forcing_number ≤ ((2 · two_forcing_number) + 4),trivial:decorative,5,1.1 random n=8..16,14,21,My[g?cBCO@?D@?@?_,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (connected)) ⇒ zero_forcing_number ≤ ((2 · two_forcing_number) + 4),trivial:decorative,5,2 hand-picked families n<=19,15,18,NsO`?_OA?O?o@_?W?K?,verified
+(((nontrivial) ∧ (eulerian)) ∧ (triangle_free)) ⇒ well_splitting_number ≤ ((4 · power_domination_number) + -1),promising:class,5,1.1 random n=8..16,13,21,Ls`GGStCP_E?E?,verified
+(((nontrivial) ∧ (planar)) ∧ (subcubic)) ⇒ outer_connected_domination_number ≤ (((3/2) · total_domination_number) + 2),promising:class,5,1.1 random n=8..16,12,11,KqO_OO?@G?__,verified
+(((nontrivial) ∧ (claw_free)) ∧ (connected)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((1/5) · size) + 3),promising:class,5,1.1 random n=8..16,11,19,J~{`GOHC?__,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ (3 · sub_total_domination_number),promising:class,5,1.1 random n=8..16,15,90,N~n^~nlzm~~n}}^|f~w,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ well_splitting_number ≤ (((3/4) · average_degree) + 3),promising:class,5,1.2 random n=8..16,16,96,O|~^VzvnvNz|~k]vmvw~~,verified
+((nontrivial) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (((5/4) · diameter) + (5/2)),promising:class,5,1.1 random n=8..16,16,22,OsP@`_GA?G?_???K_@oEC,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((1/2) · minimum_degree) + 5),promising:class,5,2 hand-picked families n<=19,13,18,L{eCKA@_C?o?_@,verified
+(((nontrivial) ∧ (claw_free)) ∧ (subcubic)) ⇒ vertex_clique_cover_number ≤ (((3/5) · diameter) + (18/5)),promising:class,5,1.1 random n=8..16,15,15,Nq?GOG@GG??@CA?@?OG,verified
+(((nontrivial) ∧ (chordal)) ∧ (subcubic)) ⇒ outer_connected_domination_number ≤ (((5/3) · total_domination_number) + (2/3)),promising:class,5,1.1 random n=8..16,11,10,J`G_GH@O??_,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (connected)) ⇒ double_roman_domination_number ≤ (((13/5) · independence_number) + (6/5)),promising:class,5,2 hand-picked families n<=19,12,15,KsdAACC@H?C@,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ double_roman_domination_number ≤ (((13/5) · independence_number) + (6/5)),promising:class,5,2 hand-picked families n<=19,12,15,KsdAACC@H?C@,verified
+(((nontrivial) ∧ (claw_free)) ∧ (connected)) ⇒ two_rainbow_domination_number ≤ (((8/7) · independence_number) + (18/7)),promising:class,5,2 hand-picked families n<=19,12,18,K~aIAC_GG_A@,verified
+((nontrivial) ∧ (claw_free)) ⇒ power_domination_number ≤ (((13/15) · two_forcing_number) + (32/15)),promising:class,5,1.3 random n=8..16,12,18,KxKwGKOCGO@@,verified
+(((nontrivial) ∧ (claw_free)) ∧ (regular)) ⇒ power_domination_number ≤ (((12/13) · two_forcing_number) + (16/13)),promising:class,5,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+((nontrivial) ∧ (tree)) ⇒ two_forcing_number ≤ (((11/13) · restrained_domination_number) + (-9/13)),promising:class,5,1.1 random n=8..16,11,10,JsaCCA?_?O?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ outer_connected_domination_number ≤ (((11/8) · roman_domination_number) + (-3/4)),promising:class,5,2 hand-picked families n<=19,18,17,QhCGGC@?G?_@?@??_?G?@??C??G,verified
+(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ outer_connected_domination_number ≤ (((11/12) · double_roman_domination_number) + (-3/4)),promising:class,5,2 hand-picked families n<=19,18,17,QhCGGC@?G?_@?@??_?G?@??C??G,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ zero_forcing_number ≤ (((3/2) · minimum_degree) + (7/2)),promising:class,5,1.1 random n=8..16,15,20,NsP@@GOA?S?d?w?C?A?,verified
+(((nontrivial) ∧ (bipartite)) ∧ (chordal)) ⇒ total_zero_forcing_number ≤ (((6/5) · restrained_domination_number) + (-2/5)),promising:class,5,2 hand-picked families n<=19,15,14,NsaA@?G?_C?G?O?G?C?,verified
+((nontrivial) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (((7/8) · order) + (-1/2)),promising:class,5,1.1 random n=8..16,13,12,Lq?W@CA?G?_A@?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (planar)) ⇒ connected_zero_forcing_number ≤ (((8/5) · vertex_cover_number) + (-3/5)),promising:class,5,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+(((nontrivial) ∧ (chordal)) ∧ (claw_free)) ⇒ connected_zero_forcing_number ≤ (((8/5) · vertex_cover_number) + (-3/5)),promising:class,5,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+((nontrivial) ∧ (eulerian)) ⇒ two_forcing_number ≤ (((5/12) · minimum_degree) + (43/6)),promising:class,5,2 hand-picked families n<=19,13,23,LsaCCA?_C?O?~~,verified
+((nontrivial) ∧ (cograph)) ⇒ min_maximal_matching_number ≤ (((2/9) · three_rainbow_domination_number) + (20/3)),promising:class,5,2 hand-picked families n<=19,17,78,PsaCF~}~f{^o~_~_^o?B~?^w,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ two_rainbow_domination_number ≤ 8,promising:class,4,2 hand-picked families n<=19,18,27,QsPOOWA?o@?E?A?BC?O?E??Ko?G,verified
+((nontrivial) ∧ (connected)) ⇒ well_splitting_number ≤ largest_laplacian_eigenvalue,trivial:decorative,4,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ vertex_clique_cover_number ≤ 10,promising:class,4,3.2 mutate near-misses,17,16,P`GOG?@?OAA??GO?GO?OC?_?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ two_rainbow_domination_number ≤ (total_domination_number + 3),promising:class,4,2 hand-picked families n<=19,15,25,N~}CI@@G@?a?C@A?@?G,verified
+(((nontrivial) ∧ (chordal)) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (domination_number + 6),promising:class,4,1.1 random n=8..16,13,12,Lq?W@CA?G?_A@?,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ two_forcing_number ≤ (4 · well_splitting_number),promising:class,4,2 hand-picked families n<=19,11,24,J|uCKED]?N?,verified
+((nontrivial) ∧ (planar)) ⇒ connected_zero_forcing_number ≤ (residue + 6),promising:class,4,1.2 random n=8..16,16,15,OoCO_P@O???@?CG@??_?_,verified
+((nontrivial) ∧ (eulerian)) ⇒ vertex_clique_cover_number ≤ (roman_domination_number + 7),promising:class,4,2 hand-picked families n<=19,13,23,LsaCCA?_C?O?~~,verified
+((nontrivial) ∧ (eulerian)) ⇒ vertex_clique_cover_number ≤ (total_domination_number + 8),promising:class,4,2 hand-picked families n<=19,13,23,LsaCCA?_C?O?~~,verified
+(((nontrivial) ∧ (planar)) ∧ (regular)) ⇒ two_rainbow_domination_number ≤ ((5/2) · radius),promising:class,4,1.1 random n=8..16,16,24,OsPH?SA?O@_D?DG?a?Gg@,verified
+(((nontrivial) ∧ (claw_free)) ∧ (regular)) ⇒ power_domination_number ≤ ((3/2) · two_forcing_number),promising:class,4,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+((nontrivial) ∧ (eulerian)) ⇒ vertex_clique_cover_number ≤ ((2 · power_domination_number) + 8),promising:class,4,2 hand-picked families n<=19,13,23,LsaCCA?_C?O?~~,verified
+((nontrivial) ∧ (chordal)) ⇒ average_shortest_path_length ≤ ((1/2) · three_rainbow_domination_number),promising:class,4,3.3 mutate near-misses,11,27,J~zfFB_wF??,verified
+(((nontrivial) ∧ (eulerian)) ∧ (triangle_free)) ⇒ vertex_clique_cover_number ≤ ((2 · domination_number) + 6),promising:class,4,2 hand-picked families n<=19,14,24,MsaCCA?_C?O?_?^~_,verified
+(((nontrivial) ∧ (subcubic)) ∧ (tree)) ⇒ connected_zero_forcing_number ≤ (((1/2) · triameter) + 1),promising:class,4,1.4 random n=8..16,14,13,Mi?HOOAG?@?C?C?C?,verified
+(((nontrivial) ∧ (planar)) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (((1/3) · triameter) + 4),promising:class,4,1.2 random n=8..16,14,13,MsP?OGC?_?_@?@?@?,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ well_splitting_number ≤ (((1/4) · triameter) + 3),promising:class,4,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (cubic)) ⇒ well_splitting_number ≤ (((1/4) · triameter) + 3),promising:class,4,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(((nontrivial) ∧ (subcubic)) ∧ (triangle_free)) ⇒ three_rainbow_domination_number ≤ (((9/4) · sub_total_domination_number) + 1),promising:class,4,3.3 mutate near-misses,18,17,QhCP?OG???_P?G??_?O@??_???G,verified
+((nontrivial) ∧ (eulerian)) ⇒ two_forcing_number ≤ (((1/2) · spectral_radius) + 6),promising:class,4,2 hand-picked families n<=19,13,23,LsaCCA?_C?O?~~,verified
+(((nontrivial) ∧ (cograph)) ∧ (connected)) ⇒ outer_connected_domination_number ≤ (((10/11) · residue) + (14/11)),promising:class,4,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ connected_zero_forcing_number ≤ (((5/3) · sub_total_domination_number) + (5/3)),promising:class,4,1.2 random n=8..16,10,12,Ix?WOS@?W,verified
+((nontrivial) ∧ (cograph)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((3/2) · two_forcing_number) + (5/2)),promising:class,4,1.1 random n=8..16,10,19,I}uCKMC`G,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ ((3/2) · independence_number),promising:class,4,3.8 mutate near-misses,12,36,K{fLRXqSonfe,verified
+(((nontrivial) ∧ (claw_free)) ∧ (subcubic)) ⇒ zero_forcing_number ≤ (((1/6) · diameter) + (13/3)),promising:class,4,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+((nontrivial) ∧ (claw_free)) ⇒ two_rainbow_domination_number ≤ (((6/5) · total_domination_number) + (12/5)),promising:class,4,2 hand-picked families n<=19,12,18,K~aIAC_GG_A@,verified
+(((nontrivial) ∧ (claw_free)) ∧ (connected)) ⇒ two_rainbow_domination_number ≤ (((8/7) · total_domination_number) + (18/7)),promising:class,4,2 hand-picked families n<=19,12,18,K~aIAC_GG_A@,verified
+(((nontrivial) ∧ (planar)) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (((1/2) · outer_connected_domination_number) + (11/2)),promising:class,4,1.2 random n=8..16,15,14,NsO?GGCG__A???A?_?G,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ double_roman_domination_number ≤ (((5/2) · diameter) + (7/2)),promising:class,4,1.2 random n=8..16,16,24,OsP??KA?gQc?I@?HA?Gg@,verified
+(((nontrivial) ∧ (claw_free)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((1/6) · diameter) + (13/3)),promising:class,4,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (connected)) ∧ (subcubic)) ⇒ outer_connected_domination_number ≤ (((12/13) · size) + (3/13)),promising:class,4,2 hand-picked families n<=19,18,17,QhCGGC@?G?_@?@??_?G?@??C??G,verified
+(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ vertex_clique_cover_number ≤ (((11/12) · connected_zero_forcing_number) + (13/12)),promising:class,4,1.1 random n=8..16,15,14,NsaCCA?_C?O?_?_?O??,verified
+((nontrivial) ∧ (chordal)) ⇒ outer_connected_domination_number ≤ (((4/3) · three_rainbow_domination_number) + -1),promising:class,4,2 hand-picked families n<=19,17,37,P~\rb_O?G?_B?B?B_@g?Y?BO,verified
+(nontrivial) ⇒ diameter ≤ (((14/5) · slater) + (7/5)),promising:universal,4,2 hand-picked families n<=19,13,15,L~CGGC@?G?_@?@,verified
+((nontrivial) ∧ (triangle_free)) ⇒ zero_forcing_number ≤ (((4/3) · two_forcing_number) + (14/3)),promising:class,4,1.1 random n=8..16,15,24,NqO`@?_DOI?A?AEg`S_,verified
+(((nontrivial) ∧ (chordal)) ∧ (planar)) ⇒ outer_connected_domination_number ≤ (((13/7) · two_rainbow_domination_number) + (-12/7)),promising:class,4,2 hand-picked families n<=19,19,18,RhCGGC@?G?_@?@??_?G?@??C??G??G,verified
+(((nontrivial) ∧ (chordal)) ∧ (claw_free)) ⇒ (((7/5) · three_rainbow_domination_number) + (-14/5)) ≤ triameter,promising:class,4,1.2 random n=8..16,12,25,K~?gW_t?`Lcd,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ (((8/13) · harmonic_index) + 2),promising:class,4,1.1 random n=8..16,13,45,L~~~|~~?Q?gBOF,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ triameter ≤ (((31/8) · total_domination_number) + (-1/2)),promising:class,4,2 hand-picked families n<=19,13,13,LxCGGC@?G?_@?@,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ (((11/18) · matching_number) + (7/3)),promising:class,4,1.1 random n=8..16,15,90,N~n^~nlzm~~n}}^|f~w,verified
+((nontrivial) ∧ (bipartite)) ⇒ min_maximal_matching_number ≤ (((3/4) · independent_domination_number) + (11/2)),promising:class,4,3.1 mutate near-misses,17,63,PsaCCA??@zn{^w^wN{B~?^w?,verified
+((nontrivial) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ 10,promising:class,3,1.1 random n=8..16,13,12,Lq?W@CA?G?_A@?,verified
+(((nontrivial) ∧ (eulerian)) ∧ (planar)) ⇒ two_forcing_number ≤ 8,promising:class,3,2 hand-picked families n<=19,13,23,LsaCCA?_C?O?~~,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ connected_zero_forcing_number ≤ (total_domination_number + 4),promising:class,3,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+((nontrivial) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ (independence_number + 3),promising:class,3,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ connected_zero_forcing_number ≤ (radius + 5),promising:class,3,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ two_forcing_number ≤ (residue + 2),promising:class,3,2 hand-picked families n<=19,16,36,O|uCKED_C?o@_D]??{??{,verified
+(((nontrivial) ∧ (chordal)) ∧ (connected)) ⇒ positive_semidefinite_zero_forcing_number ≤ (clique_number + 3),promising:class,3,1.2 random n=8..16,12,26,K~{GW[N?OA_J,verified
+(((nontrivial) ∧ (cubic)) ∧ (planar)) ⇒ connected_zero_forcing_number ≤ (zero_adjacency_eigenvalues_count + 7),promising:class,3,1.1 random n=8..16,16,24,OuO?GKC?o@?D?B?Cd?Ho?,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ positive_semidefinite_zero_forcing_number ≤ (average_degree + 3),promising:class,3,1.1 random n=8..16,11,19,J~{`GOHC?__,verified
+(nontrivial) ⇒ zero_forcing_number ≤ (two_forcing_number + 6),promising:universal,3,1.1 random n=8..16,15,27,N~PX@SbD?Q?C?H?C?AG,verified
+(((nontrivial) ∧ (claw_free)) ∧ (planar)) ⇒ connected_zero_forcing_number ≤ ((4 · power_domination_number) + 2),promising:class,3,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+((nontrivial) ∧ (claw_free)) ⇒ average_shortest_path_length ≤ ((13/18) · roman_domination_number),promising:class,3,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ positive_semidefinite_zero_forcing_number ≤ ((15/8) · average_degree),promising:class,3,1.1 random n=8..16,11,19,J~{`GOHC?__,verified
+((nontrivial) ∧ (subcubic)) ⇒ diameter ≤ ((7/3) · sub_total_domination_number),promising:class,3,3.3 mutate near-misses,18,20,QhCGGK@?G?_@?@??_?G?B??K??G,verified
+((nontrivial) ∧ (eulerian)) ⇒ vertex_clique_cover_number ≤ ((2 · burning_number) + 6),promising:class,3,2 hand-picked families n<=19,13,23,LsaCCA?_C?O?~~,verified
+(((nontrivial) ∧ (claw_free)) ∧ (cograph)) ⇒ average_shortest_path_length ≤ ((13/9) · well_splitting_number),promising:class,3,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+((nontrivial) ∧ (claw_free)) ⇒ triameter ≤ ((4 · sub_total_domination_number) + 5),promising:class,3,1.1 random n=8..16,12,20,K~{__sH???_`,verified
+((nontrivial) ∧ (subcubic)) ⇒ zero_forcing_number ≤ (((1/4) · triameter) + 4),promising:class,3,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+((nontrivial) ∧ (claw_free)) ⇒ outer_connected_domination_number ≤ (((3/2) · radius) + 3),promising:class,3,1.1 random n=8..16,11,12,Jt?GGKAGO_?,verified
+((nontrivial) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (((2/3) · outer_connected_domination_number) + 5),promising:class,3,1.1 random n=8..16,14,17,MrWGGCF?O?_@?@?@?,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (connected)) ⇒ well_splitting_number ≤ (((1/2) · largest_laplacian_eigenvalue) + 3),promising:class,3,1.1 random n=8..16,13,37,LujAQCxKxJBrFi,verified
+(nontrivial) ⇒ connected_zero_forcing_number ≤ ((10/3) · maximum_degree),promising:universal,3,1.1 random n=8..16,13,12,Lq?W@CA?G?_A@?,verified
+(((nontrivial) ∧ (connected)) ∧ (triangle_free)) ⇒ zero_forcing_number ≤ ((3 · maximum_degree) + -2),promising:class,3,2 hand-picked families n<=19,16,21,OsP?WW_G?@_EC?C???W?E,verified
+((nontrivial) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (((1/4) · triameter) + (11/2)),promising:class,3,1.1 random n=8..16,14,17,MqD`?C@?gP@??@?@_,verified
+(((nontrivial) ∧ (claw_free)) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (((1/2) · outer_connected_domination_number) + (11/2)),promising:class,3,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+(((nontrivial) ∧ (claw_free)) ∧ (planar)) ⇒ power_domination_number ≤ (((1/3) · radius) + (7/3)),promising:class,3,1.3 random n=8..16,12,18,KxKwGKOCGO@@,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ total_zero_forcing_number ≤ (((2/3) · two_forcing_number) + (16/3)),promising:class,3,1.3 random n=8..16,13,19,LsicdB?OA?c?G@,verified
+(((nontrivial) ∧ (claw_free)) ∧ (subcubic)) ⇒ connected_zero_forcing_number ≤ (((3/5) · diameter) + (23/5)),promising:class,3,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+(((nontrivial) ∧ (connected)) ∧ (planar)) ⇒ two_forcing_number ≤ (((4/13) · restrained_domination_number) + (96/13)),promising:class,3,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ two_forcing_number ≤ (((1/2) · minimum_degree) + 6),promising:class,3,3.2 mutate near-misses,12,56,K~~~~~~~v~_E,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ two_forcing_number ≤ (((1/2) · minimum_degree) + 6),promising:class,3,2 hand-picked families n<=19,17,40,P~}CKMF_C?oB_F_?O?K?B_?[,verified
+(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ zero_forcing_number ≤ (((2/3) · two_forcing_number) + (16/3)),promising:class,3,2 hand-picked families n<=19,15,26,NsaCCA?_C?O?_?_?N~w,verified
+(((nontrivial) ∧ (planar)) ∧ (subcubic)) ⇒ outer_connected_domination_number ≤ (((7/4) · diameter) + (3/4)),promising:class,3,1.1 random n=8..16,14,15,Mi?GOGcC_@A??B??_,verified
+((nontrivial) ∧ (cograph)) ⇒ zero_forcing_number ≤ (((4/3) · two_forcing_number) + (10/3)),promising:class,3,1.1 random n=8..16,12,21,K}qCKA?_CBoM,verified
+((nontrivial) ∧ (claw_free)) ⇒ outer_connected_domination_number ≤ (((7/3) · slater) + (7/3)),promising:class,3,1.1 random n=8..16,15,19,N~Gg_?@?G@_??BAC?_?,verified
+((nontrivial) ∧ (claw_free)) ⇒ outer_connected_domination_number ≤ (((7/9) · double_roman_domination_number) + (7/3)),promising:class,3,2 hand-picked families n<=19,14,33,M~~wGC@?G@_F?N?N_,verified
+((nontrivial) ∧ (claw_free)) ⇒ outer_connected_domination_number ≤ (((7/6) · roman_domination_number) + (7/3)),promising:class,3,2 hand-picked families n<=19,14,33,M~~wGC@?G@_F?N?N_,verified
+(((nontrivial) ∧ (K_4_free)) ∧ (eulerian)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((2/3) · well_splitting_number) + (16/3)),promising:class,3,2 hand-picked families n<=19,11,24,J|uCKED]?N?,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ well_splitting_number ≤ (((1/2) · algebraic_connectivity) + (11/2)),promising:class,3,1.1 random n=8..16,10,36,Iz[Zz|~^w,verified
+(((nontrivial) ∧ (chordal)) ∧ (connected)) ⇒ outer_connected_domination_number ≤ (((8/3) · residue) + -1),promising:class,3,2 hand-picked families n<=19,13,15,LsOGX?@?W_?@?B,verified
+(((nontrivial) ∧ (chordal)) ∧ (connected)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((11/8) · average_degree) + (9/4)),promising:class,3,1.1 random n=8..16,12,25,KxKw_cRCwf_@,verified
+((nontrivial) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((1/8) · triameter) + (19/4)),promising:class,3,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(((nontrivial) ∧ (cograph)) ∧ (connected)) ⇒ vertex_clique_cover_number ≤ (((2/5) · three_rainbow_domination_number) + (39/5)),promising:class,3,1.1 random n=8..16,15,14,NsaCCA?_C?O?_?_?O??,verified
+(nontrivial) ⇒ chromatic_number ≤ (((6/7) · average_degree) + (24/7)),promising:universal,3,1.1 random n=8..16,13,40,Lj\zz|~^wC?G?C,verified
+((nontrivial) ∧ (subcubic)) ⇒ average_shortest_path_length ≤ (((2/3) · harmonic_index) + (1/2)),promising:class,3,1.1 random n=8..16,11,10,JqG?gCG?G@?,verified
+(((nontrivial) ∧ (cograph)) ∧ (eulerian)) ⇒ positive_semidefinite_zero_forcing_number ≤ (((11/18) · average_degree) + (49/9)),promising:class,3,1.1 random n=8..16,11,31,J~~~wCB?wF_,verified
+(nontrivial) ⇒ triameter ≤ (((71/18) · harmonic_index) + (1/12)),promising:universal,3,3.9 mutate near-misses,14,13,MhCGGC@?G?_@?@?@?,verified
+((nontrivial) ∧ (cograph)) ⇒ vertex_clique_cover_number ≤ (((5/11) · three_rainbow_domination_number) + (84/11)),promising:class,3,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(((nontrivial) ∧ (chordal)) ∧ (eulerian)) ⇒ total_zero_forcing_number ≤ (((4/5) · maximum_degree) + (14/5)),promising:class,3,1.3 random n=8..16,11,23,J~{?GKFBwO_,verified
+(((nontrivial) ∧ (claw_free)) ∧ (planar)) ⇒ connected_zero_forcing_number ≤ (((7/8) · order) + (-1/2)),promising:class,3,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+((nontrivial) ∧ (planar)) ⇒ connected_zero_forcing_number ≤ (((7/4) · edge_cover_number) + (-1/2)),promising:class,3,2 hand-picked families n<=19,14,19,M~CGGC@?G?_@?B?B_,verified
+((nontrivial) ∧ (subcubic)) ⇒ outer_connected_domination_number ≤ (((7/3) · min_maximal_matching_number) + (14/3)),promising:class,3,3.14 mutate near-misses,18,17,Qs?Go?@@?GCC?@???OG?O?A???_,verified
+((((1/2) · annihilation_number) + (1/2)) < slater) ⇒ subcubic,unranked,,2 hand-picked families n<=19,12,13,K{_OGC@?G?`@,verified
+((((1/2) · annihilation_number) + (1/2)) < slater) ⇒ subcubic & K_4_free,unranked,,2 hand-picked families n<=19,12,13,K{_OGC@?G?`@,verified
+((((1/2) · positive_semidefinite_zero_forcing_number) + 5) ≤ total_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,13,15,LgCXwOC??@_G?@,verified
+((((1/2) · size) + 1) < independence_number) ⇒ planar,unranked,,1.2 random n=8..16,12,15,Ksa@hgA?_C?G,verified
+((((1/2) · size) + 1) < vertex_clique_cover_number) ⇒ planar,unranked,,1.2 random n=8..16,12,15,Ksa@hgA?_C?G,verified
+((((1/2) · three_rainbow_domination_number) + (1/2)) < sub_total_domination_number) ⇒ ¬eulerian,unranked,,1.1 random n=8..16,13,26,Lu`JOkk?O@cBCF,verified
+((((1/2) · well_splitting_number) + 3) < chromatic_number) ⇒ ¬K_4_free,unranked,,1.2 random n=8..16,12,16,KoCOgOH@xCG?,verified
+((((1/3) · three_rainbow_domination_number) + 2) < sub_total_domination_number) ⇒ K_4_free,unranked,,3.15 mutate near-misses,18,23,QqO`??@A_G?D?E@??C??A??[?@W,verified
+((((1/3) · triameter) + -1) = independent_domination_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+((((1/4) · edge_cover_number) + (7/2)) < average_degree) ⇒ ¬planar,unranked,,1.1 random n=8..16,10,24,I}b^ePLOW,verified
+((((1/4) · positive_semidefinite_zero_forcing_number) + (9/4)) < average_degree) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,12,17,KuGoOWA?o@_D,verified
+((((1/4) · size) + (9/4)) < positive_semidefinite_zero_forcing_number) ⇒ ¬connected,unranked,,1.2 random n=8..16,11,18,JwCWx?`GwC_,verified
+((((1/4) · triameter) + (1/4)) = outer_connected_domination_number) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,15,JrX@?cI@O?_,verified
+((((1/8) · triameter) + (9/4)) < burning_number) ⇒ ¬chordal,unranked,,2 hand-picked families n<=19,14,15,M{P@@?OCG@?C?C?C?,verified
+((((1/9) · two_forcing_number) + (25/9)) < average_degree) ⇒ ¬subcubic,unranked,,1.1 random n=8..16,11,16,JtP@?WM?Oc_,verified
+((((10/11) · min_maximal_matching_number) + (14/11)) ≤ sub_total_domination_number) ⇒ K_4_free,unranked,,1.3 random n=8..16,14,16,Ms`AADBG?G?_?_?O?,verified
+((((10/7) · min_maximal_matching_number) + (8/7)) < diameter) ⇒ ¬eulerian,unranked,,1.4 random n=8..16,13,14,Ls_?Wg??G@C@OC,verified
+((((11/12) · zero_forcing_number) + (1/12)) < two_forcing_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+((((11/13) · restrained_domination_number) + (-9/13)) < two_forcing_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,11,10,JsaCCA?_?O?,verified
+((((11/4) · positive_semidefinite_zero_forcing_number) + (1/4)) ≤ outer_connected_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,12,14,K{bcCA?_C?G?,verified
+((((11/4) · positive_semidefinite_zero_forcing_number) + (5/4)) ≤ restrained_domination_number) ⇒ planar,unranked,,2 hand-picked families n<=19,15,18,Ns\q@?_C?_@?A?@??_?,verified
+((((11/4) · positive_semidefinite_zero_forcing_number) + (5/4)) ≤ restrained_domination_number) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,13,15,LseCsA?_C?A??_,verified
+((((11/4) · three_rainbow_domination_number) + -4) < maximum_degree) ⇒ ¬planar,unranked,,1.4 random n=8..16,11,22,J}\QBDaPA__,verified
+((((12/13) · connected_zero_forcing_number) + (14/13)) < outer_connected_domination_number) ⇒ ¬cograph,unranked,,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+((((13/14) · zero_forcing_number) + (1/14)) < two_forcing_number) ⇒ ¬connected,unranked,,2 hand-picked families n<=19,18,17,QsaCCA?_C?O?_?_?O?C??_?A???,verified
+((((13/14) · zero_forcing_number) + (1/14)) ≤ two_forcing_number) ⇒ chordal,unranked,,3.2 mutate near-misses,18,57,QsaCCA?_C?O?_?_?O?F~~^~x~~_,verified
+((((13/14) · zero_forcing_number) + (1/14)) ≤ two_forcing_number) ⇒ chordal & claw_free,unranked,,2 hand-picked families n<=19,17,16,PsaCCA?_C?O?_?_?O?C??_??,verified
+((((13/14) · zero_forcing_number) + (1/14)) ≤ two_forcing_number) ⇒ claw_free,unranked,,2 hand-picked families n<=19,17,16,PsaCCA?_C?O?_?_?O?C??_??,verified
+((((14/11) · slater) + (10/11)) ≤ sub_total_domination_number) ⇒ K_4_free,unranked,,3.3 mutate near-misses,18,20,Qtl?_?@?OA?S?C?_??G?@??G?A?,verified
+((((15/7) · min_maximal_matching_number) + (13/7)) ≤ restrained_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+((((17/11) · total_domination_number) + (10/11)) < annihilation_number) ⇒ ¬subcubic,unranked,,1.1 random n=8..16,12,11,KqO_OO?@G?__,verified
+((((17/11) · total_domination_number) + (10/11)) < independence_number) ⇒ ¬subcubic,unranked,,1.2 random n=8..16,14,13,MsGGP?@?G?_A?A?A?,verified
+((((17/12) · two_rainbow_domination_number) + (-5/6)) < annihilation_number) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,17,16,PsaCCA?O@?A?A?@??O?A??G?,verified
+((((17/6) · residue) + (-5/3)) < independence_number) ⇒ ¬planar,unranked,,1.1 random n=8..16,12,21,K{aAbC]GHA?W,verified
+((((2/3) · matching_number) + (1/3)) ≤ average_shortest_path_length) ⇒ connected & planar,unranked,,3.15 mutate near-misses,13,16,Ls`r_GC@?C?O?_,verified
+((((2/3) · matching_number) + (1/3)) ≤ average_shortest_path_length) ⇒ planar,unranked,,3.15 mutate near-misses,13,16,Ls`r_GC@?C?O?_,verified
+((((2/3) · order) + (2/3)) ≤ two_rainbow_domination_number) ⇒ planar,unranked,,3.1 mutate near-misses,14,19,MseCCq?_C?G?O?EO_,verified
+((((2/3) · outer_connected_domination_number) + 5) < connected_zero_forcing_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,16,24,Os\O?CB@gAC@???A_?W?L,verified
+((((2/3) · vertex_cover_number) + (1/3)) ≤ average_shortest_path_length) ⇒ planar & K_4_free,unranked,,3.15 mutate near-misses,13,16,Ls`r_GC@?C?O?_,verified
+((((2/5) · harmonic_index) + (31/15)) < burning_number) ⇒ ¬connected,unranked,,1.1 random n=8..16,10,9,IsO__GG?_,verified
+((((2/5) · harmonic_index) + (31/15)) < burning_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,IsO__GG?_,verified
+((((2/5) · outer_connected_domination_number) + (6/5)) < slater) ⇒ ¬tree,unranked,,3.14 mutate near-misses,17,16,P`?W?cA?a??`?A?O?C??@?@?,verified
+((((2/5) · triameter) + -1) < second_largest_adjacency_eigenvalue) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,17,16,PsaCCA??G@?C?G?G?C?@??G?,verified
+((((2/5) · vertex_clique_cover_number) + (13/5)) < well_splitting_number) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+((((20/7) · sub_total_domination_number) + (-12/7)) < roman_domination_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,I`SOGGGC?,verified
+((((3/2) · domination_number) + 1) < diameter) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,11,12,JqCgGGA?GA_,verified
+((((3/2) · maximum_degree) + (-1/2)) < power_domination_number) ⇒ claw_free,unranked,,2 hand-picked families n<=19,18,17,Qs`A??@?OACC?G?G??_?GG??_??,verified
+((((3/2) · maximum_degree) + (-1/2)) < power_domination_number) ⇒ ¬connected,unranked,,2 hand-picked families n<=19,18,17,Qs`A??@?OACC?G?G??_?GG??_??,verified
+((((3/2) · maximum_degree) + (-1/2)) ≤ power_domination_number) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,18,24,QsdAACC@?GcC?G?G_?_?HG??_?G,verified
+((((3/2) · min_maximal_matching_number) + -1) < radius) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,I`Kw?L?AG,verified
+((((3/2) · min_maximal_matching_number) + -1) < radius) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,10,12,I`Kw?L?AG,verified
+((((3/2) · radius) + 3) < residue) ⇒ ¬claw_free,unranked,,3.3 mutate near-misses,18,32,Q~~{A@@G@?a?C@A?@?GG?@?C?G?,verified
+((((3/2) · restrained_domination_number) + 1) < two_rainbow_domination_number) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,19,18,RsaCA?@G??a??@A???GG???CA????G,verified
+((((3/2) · size) + (-3/2)) ≤ triameter) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,13,15,L~CGGC@?G?_@?@,verified
+((((3/2) · size) + (-3/2)) ≤ triameter) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,13,15,L~CGGC@?G?_@?@,verified
+((((3/2) · size) + (-3/2)) ≤ triameter) ⇒ planar & K_4_free,unranked,,2 hand-picked families n<=19,13,15,L~CGGC@?G?_@?@,verified
+((((3/2) · total_zero_forcing_number) + (1/2)) < independence_number) ⇒ ¬cograph,unranked,,3.5 mutate near-misses,11,16,J{aKKA@_L??,verified
+((((3/2) · two_forcing_number) + (5/2)) < vertex_cover_number) ⇒ ¬cograph,unranked,,1.1 random n=8..16,10,19,I}uCKMC`G,verified
+((((3/2) · vertex_clique_cover_number) + (-1/2)) < annihilation_number) ⇒ ¬triangle_free,unranked,,3.16 mutate near-misses,16,16,ObCG?c??G_?@?U?O??G?C,verified
+((((3/2) · zero_forcing_number) + -1) < connected_zero_forcing_number) ⇒ ¬eulerian,unranked,,1.2 random n=8..16,11,14,Juc_GCB?___,verified
+((((3/2) · zero_forcing_number) + -1) < total_zero_forcing_number) ⇒ ¬cubic,unranked,,3.16 mutate near-misses,18,27,Qs?GOSC@A_K@?G?G_?WE_GC?O?g,verified
+((((3/2) · zero_forcing_number) + -1) < total_zero_forcing_number) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,15,20,NsdAACc@?G_C?HG?C?G,verified
+((((3/4) · independence_number) + (7/4)) < well_splitting_number) ⇒ ¬bipartite,unranked,,1.1 random n=8..16,16,41,Osa?BSyF`KKoU?V??Lo?},verified
+((((3/4) · independence_number) + (7/4)) < well_splitting_number) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,10,18,Is?zqpCGW,verified
+((((3/4) · two_rainbow_domination_number) + 1) ≤ sub_total_domination_number) ⇒ subcubic,unranked,,1.3 random n=8..16,11,12,Jq?Wo?@CP@?,verified
+((((3/4) · two_rainbow_domination_number) + 1) ≤ sub_total_domination_number) ⇒ subcubic & K_4_free,unranked,,1.3 random n=8..16,11,12,Jq?Wo?@CP@?,verified
+((((3/5) · harmonic_index) + (3/5)) < radius) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+((((3/5) · matching_number) + (3/5)) < radius) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+((((3/7) · triameter) + (12/7)) < positive_semidefinite_zero_forcing_number) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+((((3/7) · triameter) + (12/7)) < positive_semidefinite_zero_forcing_number) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+((((4/3) · outer_connected_domination_number) + (2/3)) < roman_domination_number) ⇒ ¬tree,unranked,,1.2 random n=8..16,16,15,OoCO`_CG?A???`???GGC?,verified
+((((4/3) · positive_semidefinite_zero_forcing_number) + 1) < connected_zero_forcing_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+((((4/3) · two_forcing_number) + (5/3)) ≤ well_splitting_number) ⇒ ¬cograph,unranked,,1.3 random n=8..16,11,36,Jvxzzxz]oo?,verified
+((((4/3) · vertex_clique_cover_number) + (-1/3)) < vertex_cover_number) ⇒ ¬triangle_free,unranked,,1.3 random n=8..16,12,20,Ks`APWqG?a`a,verified
+((((4/5) · outer_connected_domination_number) + (8/5)) ≤ restrained_domination_number) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,11,13,J{bcC@?OA??,verified
+((((4/5) · sub_total_domination_number) + 1) < domination_number) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+((((4/5) · total_zero_forcing_number) + (14/5)) < edge_cover_number) ⇒ ¬cograph,unranked,,1.1 random n=8..16,10,13,I}PII@?O?,verified
+((((4/7) · two_forcing_number) + (10/7)) = positive_semidefinite_zero_forcing_number) ⇒ connected & K_4_free,unranked,,3.1 mutate near-misses,16,21,OsaECA?_K?OG_?_?O_CG@,verified
+((((4/9) · independence_number) + (5/9)) < average_shortest_path_length) ⇒ ¬cograph,unranked,,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+((((45/16) · average_shortest_path_length) + (-11/8)) ≤ diameter) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP@`OG@?H?ECo?F?,verified
+((((5/2) · average_degree) + -3) ≤ well_splitting_number) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,12,14,K~aAA?_G?_A?,verified
+((((5/2) · min_maximal_matching_number) + (3/2)) < edge_cover_number) ⇒ ¬subcubic,unranked,,3.4 mutate near-misses,11,10,JqO`?GCA?O?,verified
+((((5/2) · sub_total_domination_number) + -1) < connected_zero_forcing_number) ⇒ ¬subcubic,unranked,,3.15 mutate near-misses,18,19,QiGGGCB?W?_@?@??_?G?@??C??O,verified
+((((5/3) · min_maximal_matching_number) + (5/3)) < edge_cover_number) ⇒ ¬claw_free,unranked,,3.11 mutate near-misses,13,15,Ly?GWG??G@_QGA,verified
+((((5/4) · diameter) + (5/2)) < connected_zero_forcing_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,16,24,OsP??CA?_Q@H@G@GeA@__,verified
+((((5/4) · total_domination_number) + (1/2)) < independence_number) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,11,13,Jj?GGKOCWC?,verified
+((((5/6) · annihilation_number) + (5/3)) ≤ zero_forcing_number) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,17,16,PsaCCA?_C?O?_?_?O?C??_??,verified
+((((5/6) · min_maximal_matching_number) + (2/3)) < radius) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+((((5/7) · double_roman_domination_number) + (6/7)) < two_rainbow_domination_number) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,10,16,I~?gW_AHg,verified
+((((5/8) · connected_zero_forcing_number) + (29/4)) < order) ⇒ ¬cograph,unranked,,1.1 random n=8..16,10,16,ItiCKIC`O,verified
+((((5/9) · vertex_cover_number) + (2/3)) < domination_number) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+((((6/17) · double_roman_domination_number) + (9/17)) < domination_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP@`?T?_O`A?Q@@_,verified
+((((6/5) · restrained_domination_number) + (-2/5)) < total_zero_forcing_number) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,15,14,NsaA@?G?_C?G?O?G?C?,verified
+((((6/5) · total_domination_number) + (12/5)) < two_rainbow_domination_number) ⇒ ¬claw_free,unranked,,2 hand-picked families n<=19,12,18,K~aIAC_GG_A@,verified
+((((6/5) · zero_forcing_number) + (4/5)) ≤ total_zero_forcing_number) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,12,16,KsdaACC@H?C@,verified
+((((6/7) · outer_connected_domination_number) + (8/7)) < total_domination_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,14,13,Ms`A?G_?_A?CA???_,verified
+((((7/12) · vertex_cover_number) + (4/3)) ≤ sub_total_domination_number) ⇒ K_4_free,unranked,,3.6 mutate near-misses,18,20,Qtl?_?@?OA?S?C?@?O??@??G?A?,verified
+((((7/3) · outer_connected_domination_number) + (2/3)) < double_roman_domination_number) ⇒ ¬tree,unranked,,1.2 random n=8..16,16,15,OoCO`_CG?A???`???GGC?,verified
+((((7/3) · residue) + (-4/3)) < independence_number) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,14,46,M~{OxkVWQSdZG\Aj_,verified
+((((8/11) · vertex_cover_number) + (9/11)) ≤ min_maximal_matching_number) ⇒ K_4_free,unranked,,3.2 mutate near-misses,13,38,L~zfF?N?GmbYFS,verified
+((((8/11) · vertex_cover_number) + (9/11)) ≤ min_maximal_matching_number) ⇒ bipartite,unranked,,1.1 random n=8..16,13,28,LsaBrxw]???`?m,verified
+((((8/11) · vertex_cover_number) + (9/11)) ≤ min_maximal_matching_number) ⇒ triangle_free,unranked,,1.1 random n=8..16,13,13,LsaCS?@GA?A?@?,verified
+((((8/17) · size) + (10/17)) < zero_forcing_number) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,14,24,MsaCCA?_C?O?_?^~_,verified
+((((8/17) · size) + (10/17)) ≤ connected_zero_forcing_number) ⇒ connected & planar,unranked,,1.1 random n=8..16,10,15,I~aFcA?_?,verified
+((((8/17) · size) + (10/17)) ≤ connected_zero_forcing_number) ⇒ planar,unranked,,1.1 random n=8..16,10,15,I~aFcA?_?,verified
+((((8/3) · residue) + (8/3)) < maximum_degree) ⇒ ¬planar,unranked,,1.1 random n=8..16,12,27,K|lp@GsG`EcJ,verified
+((((8/5) · vertex_cover_number) + (-3/5)) < connected_zero_forcing_number) ⇒ ¬claw_free,unranked,,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+((((9/11) · three_rainbow_domination_number) + (12/11)) < roman_domination_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,15,14,NoK?G?H??@_AG_??_@?,verified
+(((1/2) · size) < connected_zero_forcing_number) ⇒ connected & planar,unranked,,1.1 random n=8..16,10,15,I~aFcA?_?,verified
+(((1/2) · size) < connected_zero_forcing_number) ⇒ planar,unranked,,1.1 random n=8..16,10,15,I~aFcA?_?,verified
+(((1/2) · size) < edge_cover_number) ⇒ planar,unranked,,1.1 random n=8..16,14,17,MqO`?C@?OA@o?@BC?,verified
+(((1/2) · total_domination_number) = positive_semidefinite_zero_forcing_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(((1/3) · three_rainbow_domination_number) = positive_semidefinite_zero_forcing_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,M{OgO?P?oA?sCA?E_,verified
+(((13/18) · roman_domination_number) < average_shortest_path_length) ⇒ ¬claw_free,unranked,,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+(((13/9) · radius) < average_shortest_path_length) ⇒ ¬claw_free,unranked,,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+(((2 · harmonic_index) + -1) ≤ spectral_radius) ⇒ cograph,unranked,,3.6 mutate near-misses,18,31,Q}bEEB?oE?W?o?o?W?E??o?@???,verified
+(((2 · positive_semidefinite_zero_forcing_number) + -1) ≤ outer_connected_domination_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(((2 · power_domination_number) + 1) < well_splitting_number) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(((2 · power_domination_number) + 1) < well_splitting_number) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(((2 · residue) + -1) < independence_number) ⇒ ¬chordal,unranked,,1.1 random n=8..16,13,20,Ltmq?DA?gDC?C?,verified
+(((2 · residue) + -1) < vertex_clique_cover_number) ⇒ ¬chordal,unranked,,1.1 random n=8..16,13,20,Ltmq?DA?gDC?C?,verified
+(((2 · total_zero_forcing_number) + -2) ≤ connected_zero_forcing_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(((2/3) · chromatic_number) = sub_total_domination_number) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,17,26,P~~wGC@?G?_@?@??_?G?@??C,verified
+(((2/3) · clique_number) = sub_total_domination_number) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,17,26,P~~wGC@?G?_@?@??_?G?@??C,verified
+(((2/3) · harmonic_index) = sub_total_domination_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,12,11,KsaCC@?OA?G?,verified
+(((2/3) · positive_semidefinite_zero_forcing_number) < power_domination_number) ⇒ ¬cubic,unranked,,1.2 random n=8..16,16,24,O{O_GgXA_C?A?A?@_?o?R,verified
+(((2/3) · size) ≤ maximum_degree) ⇒ planar,unranked,,3.5 mutate near-misses,13,18,LuaCCBO_C?O?sG,verified
+(((2/3) · vertex_cover_number) < average_shortest_path_length) ⇒ connected & planar,unranked,,1.1 random n=8..16,10,13,Is\oOOG@?,verified
+(((2/3) · vertex_cover_number) < average_shortest_path_length) ⇒ planar,unranked,,1.1 random n=8..16,10,13,Is\oOOG@?,verified
+(((2/3) · vertex_cover_number) < average_shortest_path_length) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,10,13,Is\oOOG@?,verified
+(((2/3) · vertex_cover_number) ≤ average_shortest_path_length) ⇒ K_4_free,unranked,,1.1 random n=8..16,13,15,LseCsA?_C?A??_,verified
+(((2/3) · vertex_cover_number) ≤ average_shortest_path_length) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,13,15,LseCsA?_C?A??_,verified
+(((2/5) · triameter) = sub_total_domination_number) ⇒ ¬tree,unranked,,3.4 mutate near-misses,19,18,RsaCA?_?G_?@A???_?GG???CA????G,verified
+(((26/15) · spectral_radius) < maximum_degree) ⇒ ¬claw_free,unranked,,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+(((26/9) · two_forcing_number) < average_degree) ⇒ ¬subcubic,unranked,,1.1 random n=8..16,11,16,JtP@?WM?Oc_,verified
+(((28/9) · average_shortest_path_length) < chromatic_number) ⇒ ¬K_4_free,unranked,,3.15 mutate near-misses,12,32,K}mpGTQFwIdF,verified
+(((3 · burning_number) + -2) < vertex_clique_cover_number) ⇒ ¬subcubic,unranked,,1.1 random n=8..16,12,11,KqOO`?_@?C?O,verified
+(((3 · clique_number) + -3) < positive_semidefinite_zero_forcing_number) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,16,27,O~aKCEB_C?o?_@_@o?C?@,verified
+(((3 · clique_number) + -5) < two_forcing_number) ⇒ K_4_free,unranked,,1.2 random n=8..16,14,59,M}q^|ehhjznjXXF{_,verified
+(((3 · min_maximal_matching_number) + 1) ≤ outer_connected_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+(((3 · min_maximal_matching_number) + 1) ≤ outer_connected_domination_number) ⇒ planar,unranked,,1.1 random n=8..16,11,16,J~aCFa?_C??,verified
+(((3 · min_maximal_matching_number) + 1) ≤ outer_connected_domination_number) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+(((3 · positive_semidefinite_zero_forcing_number) + -5) < restrained_domination_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,16,24,OsX_?CBC_A?CA@?F?@Og@,verified
+(((3 · positive_semidefinite_zero_forcing_number) + -5) < sub_total_domination_number) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(((3 · radius) + 2) < three_rainbow_domination_number) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,11,14,Jj?Gwc_GGA?,verified
+(((3 · zero_forcing_number) + -6) < connected_zero_forcing_number) ⇒ connected & planar,unranked,,2 hand-picked families n<=19,15,20,N~}CA@?G@?A?C?A?@??,verified
+(((3 · zero_forcing_number) + -6) < connected_zero_forcing_number) ⇒ planar,unranked,,2 hand-picked families n<=19,15,20,N~}CA@?G@?A?C?A?@??,verified
+(((3 · zero_forcing_number) + -6) < connected_zero_forcing_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,16,24,OtPX??@?OB?DA_?c??W?h,verified
+(((3/2) · average_degree) < chromatic_number) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,10,16,I~}C?G@?g,verified
+(((3/2) · independence_number) ≤ annihilation_number) ⇒ ¬bipartite,unranked,,3.16 mutate near-misses,16,16,ObCG?c??G_?@?U?O??G?C,verified
+(((3/2) · independence_number) ≤ positive_semidefinite_zero_forcing_number) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,22,Js`Ba_lN?]?,verified
+(((3/2) · independence_number) ≤ two_forcing_number) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,16,64,OsaCCA?^z~N{^w^wN{B~?,verified
+(((3/2) · independence_number) ≤ two_forcing_number) ⇒ ¬triangle_free,unranked,,2 hand-picked families n<=19,16,64,OsaCCA?^z~N{^w^wN{B~?,verified
+(((3/2) · independence_number) ≤ well_splitting_number) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,22,Js`Ba_lN?]?,verified
+(((3/2) · matching_number) ≤ harmonic_index) ⇒ K_4_free,unranked,,3.7 mutate near-misses,16,40,O~zfDB_wF?[?w?w?[?B??,verified
+(((3/2) · min_maximal_matching_number) < well_splitting_number) ⇒ ¬triangle_free,unranked,,1.2 random n=8..16,15,36,NsaBAXsY@aAqCSBa@TO,verified
+(((3/2) · restrained_domination_number) < sub_total_domination_number) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,11,12,JqCgGGA?GA_,verified
+(((3/2) · sub_total_domination_number) < chromatic_number) ⇒ ¬triangle_free,unranked,,1.2 random n=8..16,13,24,LqXbA@?C_PcMKQ,verified
+(((3/2) · sub_total_domination_number) ≤ min_maximal_matching_number) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,19,18,RsaCCA?_A?C?C?A??_?C??O??_??_?,verified
+(((3/2) · total_domination_number) < vertex_clique_cover_number) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,12,44,K}}m~bzSxIbv,verified
+(((3/2) · two_rainbow_domination_number) < three_rainbow_domination_number) ⇒ ¬cubic,unranked,,1.3 random n=8..16,16,24,OsPOoS_G?H_C?O?C_?o?J,verified
+(((3/2) · vertex_clique_cover_number) ≤ annihilation_number) ⇒ ¬triangle_free,unranked,,3.16 mutate near-misses,16,16,ObCG?c??G_?@?U?O??G?C,verified
+(((3/2) · vertex_clique_cover_number) ≤ two_forcing_number) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,16,64,OsaCCA?^z~N{^w^wN{B~?,verified
+(((3/2) · vertex_clique_cover_number) ≤ two_forcing_number) ⇒ ¬triangle_free,unranked,,2 hand-picked families n<=19,16,64,OsaCCA?^z~N{^w^wN{B~?,verified
+(((3/2) · zero_forcing_number) < total_zero_forcing_number) ⇒ planar,unranked,,2 hand-picked families n<=19,11,16,J~{`?_OA?O?,verified
+(((3/2) · zero_forcing_number) ≤ connected_zero_forcing_number) ⇒ ¬eulerian,unranked,,1.2 random n=8..16,11,14,Juc_GCB?___,verified
+(((3/2) · zero_forcing_number) ≤ total_zero_forcing_number) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,18,24,QsdAACC@?GcC?G?G_?_?HG??_?G,verified
+(((3/4) · order) < roman_domination_number) ⇒ planar & subcubic,unranked,,1.2 random n=8..16,13,12,LqCO_C@A?GG??_,verified
+(((3/4) · order) < roman_domination_number) ⇒ subcubic,unranked,,1.2 random n=8..16,13,12,LqCO_C@A?GG??_,verified
+(((3/4) · two_rainbow_domination_number) < radius) ⇒ ¬cubic,unranked,,3.3 mutate near-misses,14,21,MtPGOKB???_BKC?J?,verified
+(((3/4) · vertex_cover_number) < radius) ⇒ K_4_free,unranked,,1.2 random n=8..16,10,12,I~GO?K?AG,verified
+(((3/4) · vertex_cover_number) < radius) ⇒ connected & K_4_free,unranked,,1.2 random n=8..16,10,12,I~GO?K?AG,verified
+(((3/4) · vertex_cover_number) < radius) ⇒ connected & planar,unranked,,3.1 mutate near-misses,10,13,IpDA?KEAW,verified
+(((3/4) · vertex_cover_number) < radius) ⇒ planar,unranked,,3.1 mutate near-misses,10,13,IpDA?KEAW,verified
+(((3/4) · vertex_cover_number) < radius) ⇒ planar & K_4_free,unranked,,1.2 random n=8..16,10,12,I~GO?K?AG,verified
+(((3/5) · edge_cover_number) = connected_zero_forcing_number) ⇒ connected & planar,unranked,,1.1 random n=8..16,15,19,N`W`@?_DI?b_?@??_?G,verified
+(((3/5) · edge_cover_number) = connected_zero_forcing_number) ⇒ planar,unranked,,1.1 random n=8..16,15,19,N`W`@?_DI?b_?@??_?G,verified
+(((3/5) · order) < restrained_domination_number) ⇒ planar,unranked,,2 hand-picked families n<=19,11,16,J~{`?_OA?O?,verified
+(((3/5) · size) < vertex_clique_cover_number) ⇒ planar,unranked,,3.2 mutate near-misses,13,16,Ls`gGGC@?G?_Y?,verified
+(((4 · chromatic_number) + -4) ≤ total_zero_forcing_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,15,17,N{yCA@?OA?G?O?G?C??,verified
+(((4 · clique_number) + -2) ≤ diameter) ⇒ K_4_free,unranked,,3.13 mutate near-misses,17,19,P~GOGC@?G?_@?@??_?G?@??C,verified
+(((4 · clique_number) + -2) ≤ diameter) ⇒ connected & K_4_free,unranked,,3.13 mutate near-misses,17,19,P~GOGC@?G?_@?@??_?G?@??C,verified
+(((4 · clique_number) + -4) = largest_laplacian_eigenvalue) ⇒ K_4_free,unranked,,1.1 random n=8..16,12,14,KsaCEA?_EAO?,verified
+(((4 · positive_semidefinite_zero_forcing_number) + -7) < min_maximal_matching_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,16,24,OsP??CQ@_a?M@AG?d??OB,verified
+(((4 · zero_forcing_number) + -4) ≤ maximum_degree) ⇒ connected & planar,unranked,,3.1 mutate near-misses,13,25,L|eKKE@_K?w@_S,verified
+(((4 · zero_forcing_number) + -4) ≤ maximum_degree) ⇒ planar,unranked,,3.1 mutate near-misses,13,25,L|eKKE@_K?w@_S,verified
+(((4/3) · chromatic_number) = two_rainbow_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,14,23,M~~x@?OA?G?O?G?A?,verified
+(((4/3) · clique_number) = roman_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,14,23,M~~y@?OA?A?G?@?G?,verified
+(((4/3) · connected_zero_forcing_number) < sub_total_domination_number) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(((4/3) · independence_number) ≤ connected_zero_forcing_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,12,11,KqGGO_@?G?_A,verified
+(((4/3) · maximum_degree) < power_domination_number) ⇒ claw_free,unranked,,2 hand-picked families n<=19,18,17,Qs`A??@?OACC?G?G??_?GG??_??,verified
+(((4/3) · positive_semidefinite_zero_forcing_number) < sub_total_domination_number) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(((4/3) · positive_semidefinite_zero_forcing_number) ≤ average_shortest_path_length) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,13,15,L~CGGC@?G?_@?@,verified
+(((4/3) · positive_semidefinite_zero_forcing_number) ≤ average_shortest_path_length) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,13,15,L~CGGC@?G?_@?@,verified
+(((4/3) · vertex_cover_number) ≤ total_domination_number) ⇒ K_4_free,unranked,,3.7 mutate near-misses,14,16,MoCGY[@?O@?A?A?@?,verified
+(((4/5) · order) ≤ roman_domination_number) ⇒ K_4_free & claw_free,unranked,,1.2 random n=8..16,10,9,IoSOQ?@?_,verified
+(((4/5) · order) ≤ roman_domination_number) ⇒ claw_free,unranked,,1.2 random n=8..16,10,9,IoSOQ?@?_,verified
+(((4/5) · order) ≤ roman_domination_number) ⇒ planar & claw_free,unranked,,1.2 random n=8..16,10,9,IoSOQ?@?_,verified
+(((4/5) · order) ≤ roman_domination_number) ⇒ subcubic & claw_free,unranked,,1.2 random n=8..16,10,9,IoSOQ?@?_,verified
+(((5/2) · sub_total_domination_number) ≤ connected_zero_forcing_number) ⇒ ¬subcubic,unranked,,3.15 mutate near-misses,18,19,QiGGGCB?W?_@?@??_?G?@??C??O,verified
+(((5/3) · chromatic_number) = three_rainbow_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,13,22,L~~w_OGA?G???D,verified
+(((5/3) · min_maximal_matching_number) < matching_number) ⇒ ¬regular,unranked,,1.4 random n=8..16,14,28,M{p@@GY?gEAaBQCF?,verified
+(((5/3) · outer_connected_domination_number) < diameter) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,10,11,I`WOoGE?O,verified
+(((5/3) · outer_connected_domination_number) < diameter) ⇒ ¬triangle_free,unranked,,2 hand-picked families n<=19,10,11,I`WOoGE?O,verified
+(((5/3) · positive_semidefinite_zero_forcing_number) < connected_zero_forcing_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(((5/3) · positive_semidefinite_zero_forcing_number) < connected_zero_forcing_number) ⇒ ¬regular,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(((5/3) · positive_semidefinite_zero_forcing_number) < total_zero_forcing_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(((5/3) · positive_semidefinite_zero_forcing_number) < zero_forcing_number) ⇒ ¬regular,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(((5/3) · total_zero_forcing_number) < annihilation_number) ⇒ ¬cograph,unranked,,2 hand-picked families n<=19,10,14,ItaKKA@_G,verified
+(((5/3) · total_zero_forcing_number) < edge_cover_number) ⇒ ¬cograph,unranked,,3.5 mutate near-misses,11,16,J{aKKA@_L??,verified
+(((5/3) · total_zero_forcing_number) < independence_number) ⇒ ¬cograph,unranked,,3.5 mutate near-misses,11,16,J{aKKA@_L??,verified
+(((5/4) · total_zero_forcing_number) < average_degree) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,10,13,IsPP@_K?o,verified
+(((6/7) · total_domination_number) < min_maximal_matching_number) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,15,14,NsaCC@?G?_@?@??_?G?,verified
+(((7/2) · slater) < three_rainbow_domination_number) ⇒ ¬subcubic,unranked,,1.2 random n=8..16,12,12,K`?I?C@D?G_D,verified
+(((7/8) · roman_domination_number) < matching_number) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,16,15,Osa@?_@?GO?@?@@???G?@,verified
+(((8/3) · harmonic_index) < triameter) ⇒ ¬eulerian,unranked,,3.2 mutate near-misses,12,15,Ks`_GKW??@_E,verified
+(((8/5) · average_shortest_path_length) < radius) ⇒ ¬chordal,unranked,,1.1 random n=8..16,10,35,Ij\zz|~Fw,verified
+((2 · average_shortest_path_length) < chromatic_number) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+((2 · harmonic_index) < roman_domination_number) ⇒ ¬connected,unranked,,2 hand-picked families n<=19,12,14,K~aAA?_G?_A?,verified
+((2 · min_maximal_matching_number) < three_rainbow_domination_number) ⇒ ¬cubic,unranked,,1.3 random n=8..16,16,24,OsPOoS_G?H_C?O?C_?o?J,verified
+((2 · positive_semidefinite_zero_forcing_number) < residue) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+((2 · positive_semidefinite_zero_forcing_number) < restrained_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+((2 · positive_semidefinite_zero_forcing_number) < total_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,14,16,MuaEa?_G?O?_?G?C?,verified
+((2 · residue) ≤ independence_number) ⇒ ¬chordal,unranked,,1.1 random n=8..16,13,20,Ltmq?DA?gDC?C?,verified
+((2 · residue) ≤ vertex_clique_cover_number) ⇒ ¬chordal,unranked,,1.1 random n=8..16,13,20,Ltmq?DA?gDC?C?,verified
+((2 · slater) ≤ harmonic_index) ⇒ ¬tree,unranked,,1.1 random n=8..16,12,11,KsaCA@?O?AC?,verified
+((2 · sub_total_domination_number) < chromatic_number) ⇒ ¬K_4_free,unranked,,3.15 mutate near-misses,12,32,K}mpGTQFwIdF,verified
+((2 · total_domination_number) < well_splitting_number) ⇒ ¬planar,unranked,,1.1 random n=8..16,10,23,ItjuQHjGW,verified
+((2 · vertex_cover_number) < restrained_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+((2 · zero_forcing_number) < annihilation_number) ⇒ ¬cograph,unranked,,3.9 mutate near-misses,12,17,K{aKKA@_L?O?,verified
+((2 · zero_forcing_number) < maximum_degree) ⇒ connected & planar,unranked,,1.1 random n=8..16,10,17,IiXaQPER?,verified
+((2 · zero_forcing_number) < maximum_degree) ⇒ planar,unranked,,1.1 random n=8..16,10,17,IiXaQPER?,verified
+((3 · clique_number) ≤ diameter) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,15,17,N~CGGC@?G?_@?@??_?G,verified
+((3 · clique_number) ≤ diameter) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,15,17,N~CGGC@?G?_@?@??_?G,verified
+((3 · min_maximal_matching_number) < outer_connected_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+((3 · min_maximal_matching_number) < outer_connected_domination_number) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+((3 · min_maximal_matching_number) < restrained_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+((3 · positive_semidefinite_zero_forcing_number) < independence_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,13,15,LuaCE`?OA?G?O?,verified
+((3 · positive_semidefinite_zero_forcing_number) < restrained_domination_number) ⇒ planar,unranked,,2 hand-picked families n<=19,15,18,Ns\q@?_C?_@?A?@??_?,verified
+((3 · positive_semidefinite_zero_forcing_number) < restrained_domination_number) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,13,15,LseCsA?_C?A??_,verified
+((3 · positive_semidefinite_zero_forcing_number) ≤ connected_zero_forcing_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,11,13,J{bcCA?_C??,verified
+((3 · positive_semidefinite_zero_forcing_number) ≤ connected_zero_forcing_number) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,11,13,J{bcCA?_C??,verified
+((3 · positive_semidefinite_zero_forcing_number) ≤ outer_connected_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,12,14,K{bcCA?_C?G?,verified
+((3 · positive_semidefinite_zero_forcing_number) ≤ total_zero_forcing_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,11,13,J{bcCA?_C??,verified
+((3 · positive_semidefinite_zero_forcing_number) ≤ two_rainbow_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,11,13,J{bcC@?OA??,verified
+((3 · power_domination_number) < chromatic_number) ⇒ ¬triangle_free,unranked,,3.8 mutate near-misses,12,22,KsaCB@AIGm`k,verified
+((3 · radius) < residue) ⇒ ¬claw_free,unranked,,3.3 mutate near-misses,18,32,Q~~{A@@G@?a?C@A?@?GG?@?C?G?,verified
+((3 · slater) < connected_zero_forcing_number) ⇒ ¬subcubic,unranked,,1.2 random n=8..16,16,15,OoCO_P@O???@?CG@??_?_,verified
+((3 · vertex_cover_number) ≤ three_rainbow_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,IsaCDA?gO,verified
+((4 · min_maximal_matching_number) ≤ roman_domination_number) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,12,14,K~aAA?_G?_A?,verified
+((4 · min_maximal_matching_number) ≤ roman_domination_number) ⇒ planar,unranked,,2 hand-picked families n<=19,18,21,QsaBb`?O?C?OG?G??G?A?C??O??,verified
+((4 · min_maximal_matching_number) ≤ roman_domination_number) ⇒ planar & K_4_free,unranked,,2 hand-picked families n<=19,12,14,K~aAA?_G?_A?,verified
+((4 · minimum_degree) < two_forcing_number) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,13,23,LsaCCA?_C?O?~~,verified
+((4 · minimum_degree) ≤ average_degree) ⇒ ¬eulerian,unranked,,1.3 random n=8..16,16,68,O~f^^zxw[ZmhTxDKfJh_?,verified
+((4 · minimum_degree) ≤ well_splitting_number) ⇒ ¬eulerian,unranked,,1.1 random n=8..16,14,52,Mvy}a|FFZVmUNmK??,verified
+((4 · positive_semidefinite_zero_forcing_number) ≤ restrained_domination_number) ⇒ planar & triangle_free,unranked,,1.1 random n=8..16,10,10,IsaDC?_G?,verified
+((4 · positive_semidefinite_zero_forcing_number) ≤ restrained_domination_number) ⇒ triangle_free,unranked,,1.1 random n=8..16,10,10,IsaDC?_G?,verified
+((4 · power_domination_number) < chromatic_number) ⇒ ¬K_4_free,unranked,,3.15 mutate near-misses,12,32,K}mpGTQFwIdF,verified
+((4 · power_domination_number) < outer_connected_domination_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,16,24,OsP?oWD?h?C??B?E??o_B,verified
+((4 · power_domination_number) < restrained_domination_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,16,24,OsP?oWD?h?C??B?E??o_B,verified
+((4 · power_domination_number) ≤ connected_zero_forcing_number) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+((4 · vertex_cover_number) ≤ largest_laplacian_eigenvalue) ⇒ K_4_free,unranked,,1.1 random n=8..16,12,14,KsqCCA?_C?X?,verified
+((4 · well_splitting_number) < power_domination_number) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,15,21,N{dAH?`?OA_C?HG?C?G,verified
+((average_degree + (1/2)) < well_splitting_number) ⇒ ¬chordal,unranked,,2 hand-picked families n<=19,12,14,K~aAA?_G?_A?,verified
+((connected_zero_forcing_number + 2) < annihilation_number) ⇒ ¬cograph,unranked,,1.1 random n=8..16,10,16,IsmCKIC`O,verified
+((connected_zero_forcing_number + 5) < order) ⇒ ¬cograph,unranked,,1.1 random n=8..16,10,16,ItiCKIC`O,verified
+((min_maximal_matching_number + 2) < matching_number) ⇒ ¬cograph,unranked,,1.1 random n=8..16,12,22,K{zEEI?_K@OD,verified
+((outer_connected_domination_number + 4) ≤ total_zero_forcing_number) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+((outer_connected_domination_number + 4) ≤ total_zero_forcing_number) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,14,19,MxCWWC@?W@_@?@?@_,verified
+((positive_semidefinite_zero_forcing_number + 1) < sub_total_domination_number) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+((radius + 3) ≤ well_splitting_number) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+((restrained_domination_number + 1) < residue) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,10,14,IwCX@Cb@G,verified
+((roman_domination_number + 1) < two_rainbow_domination_number) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,10,16,I~?gW_AHg,verified
+((total_domination_number + 2) < well_splitting_number) ⇒ ¬planar,unranked,,1.1 random n=8..16,10,23,ItjuQHjGW,verified
+((total_domination_number + 3) < vertex_clique_cover_number) ⇒ ¬subcubic,unranked,,1.1 random n=8..16,15,14,Ni?GOOC@@C?@?@??_?O,verified
+((total_zero_forcing_number + 2) < annihilation_number) ⇒ ¬cograph,unranked,,1.1 random n=8..16,10,16,IsmCKIC`O,verified
+((two_forcing_number + 5) < edge_cover_number) ⇒ ¬cograph,unranked,,3.8 mutate near-misses,13,19,LtiCKI?_K@O?g?,verified
+((zero_forcing_number + -2) < power_domination_number) ⇒ planar,unranked,,2 hand-picked families n<=19,11,16,J~{`?_OA?O?,verified
+(4 < chromatic_number) ⇒ ¬K_4_free,unranked,,3.15 mutate near-misses,12,32,K}mpGTQFwIdF,verified
+(4 ≤ chromatic_number) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+(algebraic_connectivity ≤ (((1/15) · clique_number) + (-2/15))) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,13,28,L~~~{A??O?_@?H,verified
+(annihilation_number < (((13/12) · total_zero_forcing_number) + (-7/6))) ⇒ ¬tree,unranked,,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(annihilation_number < (((5/2) · power_domination_number) + (-3/2))) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,18,17,QsOGQ?@?Q??@?AO???G?AO?@???,verified
+(annihilation_number < ((2 · slater) + -1)) ⇒ subcubic,unranked,,2 hand-picked families n<=19,12,13,K{_OGC@?G?`@,verified
+(annihilation_number < ((2 · slater) + -1)) ⇒ subcubic & K_4_free,unranked,,2 hand-picked families n<=19,12,13,K{_OGC@?G?`@,verified
+(annihilation_number < ((5/6) · connected_zero_forcing_number)) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,IqGOOOC@?,verified
+(annihilation_number = ((3/2) · restrained_domination_number)) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,IsO__GG?_,verified
+(average_degree < (((1/2) · well_splitting_number) + 1)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,12,14,K~aAA?_G?_A?,verified
+(average_degree < ((2/3) · chromatic_number)) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,10,16,I~}C?G@?g,verified
+(average_degree ≤ (((1/8) · vertex_clique_cover_number) + (7/8))) ⇒ planar,unranked,,2 hand-picked families n<=19,18,21,QsaBb`?O?C?OG?G??G?A?C??O??,verified
+(average_degree ≤ (((1/9) · outer_connected_domination_number) + (8/9))) ⇒ planar,unranked,,3.6 mutate near-misses,19,22,RsaCB`oOA??G?OG?C??@??G?O??_??,verified
+(average_degree ≤ (((2/5) · well_splitting_number) + (6/5))) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,12,14,K~aAA?_G?_A?,verified
+(average_shortest_path_length < (((1/6) · vertex_clique_cover_number) + (5/6))) ⇒ ¬subcubic,unranked,,3.1 mutate near-misses,17,25,PsP?POC@??_DGAC`?O?_D?WG,verified
+(average_shortest_path_length < (((1/7) · roman_domination_number) + (5/7))) ⇒ ¬chordal,unranked,,2 hand-picked families n<=19,18,24,Qv}CA@?M@?C??C?CA??_?A??G??,verified
+(average_shortest_path_length < (((2/3) · power_domination_number) + (1/3))) ⇒ ¬tree,unranked,,1.1 random n=8..16,11,10,JsaCA@?G@??,verified
+(average_shortest_path_length < (((5/11) · positive_semidefinite_zero_forcing_number) + (-4/11))) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(average_shortest_path_length < (((5/11) · positive_semidefinite_zero_forcing_number) + (-4/11))) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(average_shortest_path_length < (((5/11) · well_splitting_number) + (-4/11))) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(average_shortest_path_length < (((5/11) · well_splitting_number) + (-4/11))) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(average_shortest_path_length < ((1/2) · chromatic_number)) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+(average_shortest_path_length < ((5/8) · radius)) ⇒ ¬chordal,unranked,,1.1 random n=8..16,10,35,Ij\zz|~Fw,verified
+(burning_number < (((1/3) · vertex_clique_cover_number) + (2/3))) ⇒ ¬subcubic,unranked,,1.1 random n=8..16,12,11,KqOO`?_@?C?O,verified
+(burning_number < (((1/5) · vertex_cover_number) + (7/5))) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,18,17,QsaCCA?_@?A?A?@??O?A??G??O?,verified
+(burning_number < (((1/6) · min_maximal_matching_number) + (5/3))) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,18,81,QsaCCA?_B~n}^{^{N}B~_^{@~o?,verified
+(burning_number < (((2/11) · vertex_cover_number) + (18/11))) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,16,15,OsaCCA?G?_@?@??_?G?@?,verified
+(burning_number < (((3/17) · two_rainbow_domination_number) + (22/17))) ⇒ ¬subcubic,unranked,,3.4 mutate near-misses,14,13,MqO`?O@?OG?_?_?_?,verified
+(burning_number < chromatic_number) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+(chromatic_number = ((3/2) · sub_total_domination_number)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,17,26,P~~wGC@?G?_@?@??_?G?@??C,verified
+(chromatic_number = ((3/4) · diameter)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,13,22,L~~wGC@?G?_@?@,verified
+(chromatic_number = ((3/4) · diameter)) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,13,22,L~~wGC@?G?_@?@,verified
+(chromatic_number = ((3/4) · two_rainbow_domination_number)) ⇒ K_4_free,unranked,,1.1 random n=8..16,14,23,M~~x@?OA?G?O?G?A?,verified
+(chromatic_number = (4 · zero_adjacency_eigenvalues_count)) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,12,24,KsTBA?kLOfA[,verified
+(chromatic_number ≤ (((1/5) · connected_zero_forcing_number) + (8/5))) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,14,16,MsaCCA?_C?O?_A_A_,verified
+(chromatic_number ≤ ((-2/3) · smallest_adjacency_eigenvalue)) ⇒ K_4_free,unranked,,3.1 mutate near-misses,15,45,NsaBzx{^JWJ_Z?N?@E?,verified
+(clique_number < (((1/8) · connected_zero_forcing_number) + (7/4))) ⇒ ¬claw_free,unranked,,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+(clique_number = ((3/2) · sub_total_domination_number)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,17,26,P~~wGC@?G?_@?@??_?G?@??C,verified
+(clique_number = ((3/4) · diameter)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,13,22,L~~wGC@?G?_@?@,verified
+(clique_number = ((3/4) · diameter)) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,13,22,L~~wGC@?G?_@?@,verified
+(clique_number ≤ (((1/6) · connected_zero_forcing_number) + (5/3))) ⇒ connected & K_4_free,unranked,,3.1 mutate near-misses,16,78,O~zfFB_wB~n}^{^{N}B~_,verified
+(clique_number ≤ ((-2/3) · smallest_adjacency_eigenvalue)) ⇒ K_4_free,unranked,,3.1 mutate near-misses,15,45,NsaBzx{^JWJ_Z?N?@E?,verified
+(clique_number ≤ ((1/3) · diameter)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,15,17,N~CGGC@?G?_@?@??_?G,verified
+(clique_number ≤ ((1/3) · diameter)) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,15,17,N~CGGC@?G?_@?@??_?G,verified
+(connected_zero_forcing_number < (((13/12) · maximum_degree) + (-7/6))) ⇒ ¬tree,unranked,,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(connected_zero_forcing_number < (((13/12) · outer_connected_domination_number) + (-7/6))) ⇒ ¬cograph,unranked,,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(connected_zero_forcing_number < (((13/12) · zero_forcing_number) + (-1/12))) ⇒ ¬tree,unranked,,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(connected_zero_forcing_number < (((4/7) · largest_laplacian_eigenvalue) + (-2/7))) ⇒ ¬regular,unranked,,1.1 random n=8..16,14,21,MtX?GCABOB?@?HC@_,verified
+(connected_zero_forcing_number < ((1/2) · maximum_degree)) ⇒ connected & planar,unranked,,1.1 random n=8..16,10,18,IiXaQPEV?,verified
+(connected_zero_forcing_number < ((1/2) · maximum_degree)) ⇒ planar,unranked,,1.1 random n=8..16,10,18,IiXaQPEV?,verified
+(connected_zero_forcing_number < ((3/4) · sub_total_domination_number)) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(connected_zero_forcing_number < (order + -5)) ⇒ ¬cograph,unranked,,1.1 random n=8..16,10,16,ItiCKIC`O,verified
+(connected_zero_forcing_number = (((4/3) · total_domination_number) + (1/3))) ⇒ connected & planar,unranked,,1.1 random n=8..16,12,17,KiTYo_OA?K?@,verified
+(connected_zero_forcing_number = (((4/3) · total_domination_number) + (1/3))) ⇒ planar,unranked,,1.1 random n=8..16,12,17,KiTYo_OA?K?@,verified
+(connected_zero_forcing_number = (((7/4) · total_domination_number) + (-1/2))) ⇒ connected & planar,unranked,,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+(connected_zero_forcing_number = (((7/4) · total_domination_number) + (-1/2))) ⇒ planar,unranked,,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+(diameter < (((1/3) · vertex_clique_cover_number) + (2/3))) ⇒ ¬claw_free,unranked,,1.2 random n=8..16,14,39,M~|IH?pGxZaCClBB?,verified
+(diameter < (((3/8) · residue) + (5/8))) ⇒ ¬claw_free,unranked,,3.5 mutate near-misses,13,27,L~~~y?_C?O?_?_,verified
+(diameter < (chromatic_number + -1)) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+(diameter = (((3/2) · min_maximal_matching_number) + -1)) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,IqP?_OC?O,verified
+(diameter = (((3/4) · roman_domination_number) + -1)) ⇒ ¬tree,unranked,,1.1 random n=8..16,11,10,JsPA?OC?_?_,verified
+(diameter = (((8/3) · zero_forcing_number) + -6)) ⇒ connected & planar,unranked,,2 hand-picked families n<=19,16,30,O~~~wC@?G?_@?@??_?G?@,verified
+(diameter = (((8/3) · zero_forcing_number) + -6)) ⇒ planar,unranked,,2 hand-picked families n<=19,16,30,O~~~wC@?G?_@?@??_?G?@,verified
+(diameter = ((4/3) · chromatic_number)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,13,22,L~~wGC@?G?_@?@,verified
+(diameter = ((4/3) · chromatic_number)) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,13,22,L~~wGC@?G?_@?@,verified
+(diameter = ((4/3) · clique_number)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,13,22,L~~wGC@?G?_@?@,verified
+(diameter = ((4/3) · clique_number)) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,13,22,L~~wGC@?G?_@?@,verified
+(diameter ≤ ((2/5) · vertex_clique_cover_number)) ⇒ ¬claw_free,unranked,,1.2 random n=8..16,14,39,M~|IH?pGxZaCClBB?,verified
+(domination_number < (((1/7) · min_maximal_matching_number) + (6/7))) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,18,81,QsaCCA?_B~n}^{^{N}B~_^{@~o?,verified
+(domination_number < (((1/7) · min_maximal_matching_number) + (6/7))) ⇒ ¬triangle_free,unranked,,2 hand-picked families n<=19,18,81,QsaCCA?_B~n}^{^{N}B~_^{@~o?,verified
+(domination_number = (((1/3) · triameter) + -1)) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+(domination_number = (((7/2) · diameter) + -5)) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,18,17,QsaCCA?_@?A?A?@??O?A??G??O?,verified
+(double_roman_domination_number < (((17/6) · domination_number) + (-3/2))) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP@`?T?_O`A?Q@@_,verified
+(double_roman_domination_number < (((25/11) · min_maximal_matching_number) + (8/11))) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,11,10,JsaA@?OA?G?,verified
+(double_roman_domination_number < (((3/7) · min_maximal_matching_number) + (18/7))) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,18,81,QsaCCA?_B~n}^{^{N}B~_^{@~o?,verified
+(double_roman_domination_number < (((3/7) · min_maximal_matching_number) + (18/7))) ⇒ ¬triangle_free,unranked,,2 hand-picked families n<=19,18,81,QsaCCA?_B~n}^{^{N}B~_^{@~o?,verified
+(double_roman_domination_number < (triameter + -4)) ⇒ ¬eulerian,unranked,,1.2 random n=8..16,11,16,Js{W_S??gD?,verified
+(edge_cover_number < (((13/12) · total_zero_forcing_number) + (-7/6))) ⇒ ¬tree,unranked,,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(edge_cover_number < (((3/2) · restrained_domination_number) + -3)) ⇒ planar,unranked,,1.3 random n=8..16,11,16,J{bFK@?O@G?,verified
+(edge_cover_number = ((3/2) · restrained_domination_number)) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,IsO__GG?_,verified
+(edge_cover_number = ((5/3) · connected_zero_forcing_number)) ⇒ connected & planar,unranked,,1.1 random n=8..16,15,19,N`W`@?_DI?b_?@??_?G,verified
+(edge_cover_number = ((5/3) · connected_zero_forcing_number)) ⇒ planar,unranked,,1.1 random n=8..16,15,19,N`W`@?_DI?b_?@??_?G,verified
+(edge_cover_number = ((5/3) · zero_forcing_number)) ⇒ planar,unranked,,1.1 random n=8..16,14,17,MiO@gO@?oA?OKA??_,verified
+(edge_cover_number ≤ ((3/4) · two_rainbow_domination_number)) ⇒ planar,unranked,,2 hand-picked families n<=19,12,15,Ks`ra?CG?CA?,verified
+(harmonic_index < (((11/8) · power_domination_number) + (1/8))) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,15,21,N{dAH?`?OA_C?HG?C?G,verified
+(harmonic_index < (((5/2) · burning_number) + (-31/6))) ⇒ ¬connected,unranked,,1.1 random n=8..16,10,9,IsO__GG?_,verified
+(harmonic_index < (((5/2) · burning_number) + (-31/6))) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,IsO__GG?_,verified
+(harmonic_index < ((3/8) · triameter)) ⇒ ¬eulerian,unranked,,3.2 mutate near-misses,12,15,Ks`_GKW??@_E,verified
+(harmonic_index < ((7/9) · vertex_cover_number)) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,12,15,Ks`ra?CG?CA?,verified
+(harmonic_index ≤ (((1/2) · spectral_radius) + (1/2))) ⇒ cograph,unranked,,3.6 mutate near-misses,18,31,Q}bEEB?oE?W?o?o?W?E??o?@???,verified
+(harmonic_index ≤ (((1/3) · restrained_domination_number) + (1/3))) ⇒ planar,unranked,,3.5 mutate near-misses,13,18,LuaCCBO_C?O?sG,verified
+(harmonic_index ≤ ((3/8) · restrained_domination_number)) ⇒ planar,unranked,,3.5 mutate near-misses,13,18,LuaCCBO_C?O?sG,verified
+(harmonic_index ≤ ((7/9) · vertex_cover_number)) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,18,17,QsaCCA?_@?A?A?@??O?A??G??O?,verified
+(harmonic_index ≤ (second_largest_adjacency_eigenvalue + (4/3))) ⇒ chordal,unranked,,1.1 random n=8..16,12,12,KsaCC??Ag?_A,verified
+(harmonic_index ≤ -smallest_adjacency_eigenvalue) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,IsaCDA?gO,verified
+(independence_number < (((13/12) · total_zero_forcing_number) + (-7/6))) ⇒ ¬tree,unranked,,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(independence_number < (((3/4) · connected_zero_forcing_number) + (-5/4))) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(independence_number < (((5/2) · power_domination_number) + (-3/2))) ⇒ ¬tree,unranked,,1.1 random n=8..16,12,11,KsaAA?_G?O@?,verified
+(independence_number < (((9/4) · average_shortest_path_length) + (-5/4))) ⇒ ¬cograph,unranked,,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+(independence_number < ((1/2) · positive_semidefinite_zero_forcing_number)) ⇒ ¬K_4_free,unranked,,1.2 random n=8..16,11,29,Jsfha\QZjb?,verified
+(independence_number = (((4/3) · slater) + (-2/3))) ⇒ claw_free,unranked,,3.1 mutate near-misses,17,23,P{O_oW??G@_@?@?`??O?B??k,verified
+(independence_number = (((5/16) · triameter) + (7/16))) ⇒ claw_free,unranked,,1.1 random n=8..16,13,13,LqO__cA?O@?A?@,verified
+(independence_number = (((5/16) · triameter) + (7/16))) ⇒ connected & claw_free,unranked,,1.1 random n=8..16,13,13,LqO__cA?O@?A?@,verified
+(independence_number = ((3/2) · restrained_domination_number)) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,IsO__GG?_,verified
+(independence_number ≤ (((2/3) · connected_zero_forcing_number) + -1)) ⇒ ¬triangle_free,unranked,,2 hand-picked families n<=19,14,49,MsaCC@~^r}Nw^o^o?,verified
+(independence_number ≤ ((2/3) · positive_semidefinite_zero_forcing_number)) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,22,Js`Ba_lN?]?,verified
+(independent_domination_number < (((1/6) · min_maximal_matching_number) + (5/6))) ⇒ ¬bipartite,unranked,,3.1 mutate near-misses,17,64,PsaCCA??Bzn{^w^wN{B~?^w?,verified
+(independent_domination_number < (((1/6) · min_maximal_matching_number) + (5/6))) ⇒ ¬triangle_free,unranked,,3.1 mutate near-misses,17,64,PsaCCA??Bzn{^w^wN{B~?^w?,verified
+(independent_domination_number < (((1/6) · well_splitting_number) + (5/6))) ⇒ ¬triangle_free,unranked,,3.1 mutate near-misses,16,50,Osa?@|mVbkNO?^?^N_Bw?,verified
+(independent_domination_number = (((2/5) · vertex_clique_cover_number) + (-1/5))) ⇒ ¬regular,unranked,,2 hand-picked families n<=19,15,30,Ns`jAoEGGC_DCD?Qb?g,verified
+(largest_laplacian_eigenvalue < (((1/9) · diameter) + (35/9))) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(largest_laplacian_eigenvalue < (((1/9) · diameter) + (35/9))) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(largest_laplacian_eigenvalue < (((1/9) · diameter) + (35/9))) ⇒ planar & K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(largest_laplacian_eigenvalue < (((3/5) · zero_forcing_number) + (9/5))) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,16,21,Os`@?_G@_I?c?o?g?G?@@,verified
+(matching_number < ((1/3) · restrained_domination_number)) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,IsaCDA?gO,verified
+(matching_number < well_splitting_number) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,22,Js`Ba_lN?]?,verified
+(matching_number = (((3/4) · triameter) + (-3/2))) ⇒ ¬tree,unranked,,3.6 mutate near-misses,18,17,QsaCCA?O@??@C?A??_?C??O??_?,verified
+(matching_number ≤ (((3/2) · average_shortest_path_length) + (-1/2))) ⇒ connected & planar,unranked,,3.15 mutate near-misses,13,16,Ls`r_GC@?C?O?_,verified
+(matching_number ≤ (((3/2) · average_shortest_path_length) + (-1/2))) ⇒ planar,unranked,,3.15 mutate near-misses,13,16,Ls`r_GC@?C?O?_,verified
+(matching_number ≤ ((-12/17) · smallest_adjacency_eigenvalue)) ⇒ K_4_free,unranked,,1.2 random n=8..16,11,13,JsaCCQH_C??,verified
+(matching_number ≤ ((2/3) · harmonic_index)) ⇒ K_4_free,unranked,,3.7 mutate near-misses,16,40,O~zfDB_wF?[?w?w?[?B??,verified
+(maximum_degree < (((1/2) · zero_forcing_number) + (1/2))) ⇒ ¬tree,unranked,,1.1 random n=8..16,16,15,OsPA@?_G?_A??@??_?O?C,verified
+(maximum_degree < (((2/3) · power_domination_number) + (1/3))) ⇒ claw_free,unranked,,2 hand-picked families n<=19,18,17,Qs`A??@?OACC?G?G??_?GG??_??,verified
+(maximum_degree < (((2/3) · power_domination_number) + (1/3))) ⇒ ¬connected,unranked,,2 hand-picked families n<=19,18,17,Qs`A??@?OACC?G?G??_?GG??_??,verified
+(maximum_degree < (((2/3) · power_domination_number) + (1/3))) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,18,17,Qs`A??@?OACC?G?G??_?GG??_??,verified
+(maximum_degree < (((2/3) · power_domination_number) + (4/3))) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,15,20,NsdAACc@?G_C?HG?C?G,verified
+(maximum_degree < ((3/4) · power_domination_number)) ⇒ claw_free,unranked,,2 hand-picked families n<=19,18,17,Qs`A??@?OACC?G?G??_?GG??_??,verified
+(maximum_degree < ((3/4) · power_domination_number)) ⇒ ¬connected,unranked,,2 hand-picked families n<=19,18,17,Qs`A??@?OACC?G?G??_?GG??_??,verified
+(maximum_degree < power_domination_number) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,15,20,NsdAACc@?G_C?HG?C?G,verified
+(maximum_degree ≤ (((1/2) · well_splitting_number) + 1)) ⇒ K_4_free,unranked,,3.11 mutate near-misses,16,31,O~`@?_IB?Q_k@_?G_HgCc,verified
+(maximum_degree ≤ ((1/2) · zero_forcing_number)) ⇒ ¬tree,unranked,,1.1 random n=8..16,16,15,OsPA@?_G?_A??@??_?O?C,verified
+(maximum_degree ≤ ((3/4) · two_forcing_number)) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,16,15,OsPAA?_G@?C?C?C?A??_?,verified
+(min_maximal_matching_number < (((16/15) · domination_number) + (-6/5))) ⇒ ¬eulerian,unranked,,1.2 random n=8..16,15,22,Ns`AA?M??a_AGhG_C@?,verified
+(min_maximal_matching_number < (((2/3) · radius) + (2/3))) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,I`Kw?L?AG,verified
+(min_maximal_matching_number < (((2/3) · radius) + (2/3))) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,10,12,I`Kw?L?AG,verified
+(min_maximal_matching_number < (((3/5) · edge_cover_number) + -1)) ⇒ ¬claw_free,unranked,,3.11 mutate near-misses,13,15,Ly?GWG??G@_QGA,verified
+(min_maximal_matching_number < (((7/10) · diameter) + (-4/5))) ⇒ ¬eulerian,unranked,,1.4 random n=8..16,13,14,Ls_?Wg??G@C@OC,verified
+(min_maximal_matching_number < ((1/2) · three_rainbow_domination_number)) ⇒ ¬cubic,unranked,,1.3 random n=8..16,16,24,OsPOoS_G?H_C?O?C_?o?J,verified
+(min_maximal_matching_number < ((1/3) · outer_connected_domination_number)) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+(min_maximal_matching_number < ((3/5) · matching_number)) ⇒ ¬regular,unranked,,1.4 random n=8..16,14,28,M{p@@GY?gEAaBQCF?,verified
+(min_maximal_matching_number ≤ (((7/18) · second_largest_adjacency_eigenvalue) + 1)) ⇒ chordal,unranked,,3.3 mutate near-misses,14,16,M}a?WCA?_C?O?_?_?,verified
+(min_maximal_matching_number ≤ (((7/18) · second_largest_adjacency_eigenvalue) + 1)) ⇒ chordal & K_4_free,unranked,,3.3 mutate near-misses,14,16,M}a?WCA?_C?O?_?_?,verified
+(min_maximal_matching_number ≤ (((7/18) · second_largest_adjacency_eigenvalue) + 1)) ⇒ chordal & planar,unranked,,3.3 mutate near-misses,14,16,M}a?WCA?_C?O?_?_?,verified
+(minimum_degree = ((1/4) · chromatic_number)) ⇒ ¬triangle_free,unranked,,3.1 mutate near-misses,12,21,KsTa@ciD_h?G,verified
+(minimum_degree ≤ ((1/4) · average_degree)) ⇒ ¬eulerian,unranked,,1.3 random n=8..16,16,68,O~f^^zxw[ZmhTxDKfJh_?,verified
+(minimum_degree ≤ ((1/4) · well_splitting_number)) ⇒ ¬eulerian,unranked,,1.1 random n=8..16,14,52,Mvy}a|FFZVmUNmK??,verified
+(order < (((7/2) · power_domination_number) + (-3/2))) ⇒ ¬connected,unranked,,1.2 random n=8..16,12,11,Ks`AA?_G?G?_,verified
+(order < (((7/2) · power_domination_number) + (-3/2))) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,12,16,KsdaACC@H?C@,verified
+(order < (((7/2) · power_domination_number) + (-3/2))) ⇒ ¬tree,unranked,,1.2 random n=8..16,12,11,Ks`AA?_G?G?_,verified
+(order < ((4/3) · roman_domination_number)) ⇒ planar & subcubic,unranked,,1.2 random n=8..16,13,12,LqCO_C@A?GG??_,verified
+(order < ((4/3) · roman_domination_number)) ⇒ subcubic,unranked,,1.2 random n=8..16,13,12,LqCO_C@A?GG??_,verified
+(order < ((5/3) · restrained_domination_number)) ⇒ planar,unranked,,2 hand-picked families n<=19,11,16,J~{`?_OA?O?,verified
+(order < (triameter + -2)) ⇒ ¬eulerian,unranked,,3.2 mutate near-misses,12,15,Ks`_GKW??@_E,verified
+(order = ((4 · power_domination_number) + -2)) ⇒ ¬eulerian,unranked,,3.1 mutate near-misses,18,24,QsdAACC@HG??G@?@??h?G??_?AG,verified
+(order ≤ (((28/15) · restrained_domination_number) + (-52/15))) ⇒ K_4_free,unranked,,1.1 random n=8..16,11,13,J{bcC@?OA??,verified
+(order ≤ (((28/15) · restrained_domination_number) + (-52/15))) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,11,13,J{bcC@?OA??,verified
+(order ≤ (((3/2) · two_rainbow_domination_number) + -1)) ⇒ planar,unranked,,3.1 mutate near-misses,14,19,MseCCq?_C?G?O?EO_,verified
+(outer_connected_domination_number < (((1/2) · three_rainbow_domination_number) + -1)) ⇒ ¬subcubic,unranked,,1.2 random n=8..16,16,23,OsPP@OA?_`@G?H?C?a??F,verified
+(outer_connected_domination_number < (((4/3) · restrained_domination_number) + (-7/3))) ⇒ planar,unranked,,1.1 random n=8..16,12,17,K~aCCBo_C?G?,verified
+(outer_connected_domination_number < (((4/3) · restrained_domination_number) + (-7/3))) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,11,13,J{bcC@?OA??,verified
+(outer_connected_domination_number < (((5/2) · power_domination_number) + (-3/2))) ⇒ ¬tree,unranked,,1.1 random n=8..16,12,11,KsaAA?_G?O@?,verified
+(outer_connected_domination_number < ((2 · chromatic_number) + -3)) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+(outer_connected_domination_number < ((3/5) · diameter)) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,10,11,I`WOoGE?O,verified
+(outer_connected_domination_number < ((3/5) · diameter)) ⇒ ¬triangle_free,unranked,,2 hand-picked families n<=19,10,11,I`WOoGE?O,verified
+(outer_connected_domination_number < (residue + -1)) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,13,28,L~~w_WD@WC?@?F,verified
+(positive_semidefinite_zero_forcing_number < (((1/2) · connected_zero_forcing_number) + (1/2))) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(positive_semidefinite_zero_forcing_number < (((1/2) · connected_zero_forcing_number) + (1/2))) ⇒ ¬regular,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(positive_semidefinite_zero_forcing_number < (((1/2) · zero_forcing_number) + (1/2))) ⇒ ¬regular,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(positive_semidefinite_zero_forcing_number < (((1/4) · residue) + (9/4))) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,M{OgO?P?oA?sCA?E_,verified
+(positive_semidefinite_zero_forcing_number < (((1/5) · sub_total_domination_number) + (11/5))) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(positive_semidefinite_zero_forcing_number < (((1/8) · vertex_clique_cover_number) + (7/8))) ⇒ bipartite,unranked,,1.1 random n=8..16,12,12,KsbCCA?_C?G?,verified
+(positive_semidefinite_zero_forcing_number < (((1/8) · vertex_clique_cover_number) + (7/8))) ⇒ bipartite & planar,unranked,,1.1 random n=8..16,12,12,KsbCCA?_C?G?,verified
+(positive_semidefinite_zero_forcing_number < (((1/8) · vertex_clique_cover_number) + (7/8))) ⇒ connected & bipartite,unranked,,1.1 random n=8..16,12,12,KsbCCA?_C?G?,verified
+(positive_semidefinite_zero_forcing_number < (((1/8) · vertex_clique_cover_number) + (7/8))) ⇒ connected & triangle_free,unranked,,1.1 random n=8..16,12,12,KsbCCA?_C?G?,verified
+(positive_semidefinite_zero_forcing_number < (((1/8) · vertex_clique_cover_number) + (7/8))) ⇒ planar & triangle_free,unranked,,1.1 random n=8..16,12,12,KsbCCA?_C?G?,verified
+(positive_semidefinite_zero_forcing_number < (((1/8) · vertex_clique_cover_number) + (7/8))) ⇒ triangle_free,unranked,,1.1 random n=8..16,12,12,KsbCCA?_C?G?,verified
+(positive_semidefinite_zero_forcing_number < (((2/9) · connected_zero_forcing_number) + (7/9))) ⇒ connected & planar,unranked,,1.1 random n=8..16,14,19,Msa?A\{?OA?G?O?O?,verified
+(positive_semidefinite_zero_forcing_number < ((1/2) · burning_number)) ⇒ connected & triangle_free,unranked,,3.2 mutate near-misses,18,18,QhCGGC@?G?_@?@??_?G?@??K??G,verified
+(positive_semidefinite_zero_forcing_number < ((1/2) · burning_number)) ⇒ planar & triangle_free,unranked,,3.2 mutate near-misses,18,18,QhCGGC@?G?_@?@??_?G?@??K??G,verified
+(positive_semidefinite_zero_forcing_number < ((1/2) · burning_number)) ⇒ triangle_free,unranked,,3.2 mutate near-misses,18,18,QhCGGC@?G?_@?@??_?G?@??K??G,verified
+(positive_semidefinite_zero_forcing_number < ((1/2) · restrained_domination_number)) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,I{bcA@?O?,verified
+(positive_semidefinite_zero_forcing_number < ((3/4) · sub_total_domination_number)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(positive_semidefinite_zero_forcing_number < ((3/5) · connected_zero_forcing_number)) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(positive_semidefinite_zero_forcing_number < ((3/5) · connected_zero_forcing_number)) ⇒ ¬regular,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(positive_semidefinite_zero_forcing_number < ((3/5) · zero_forcing_number)) ⇒ ¬regular,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(positive_semidefinite_zero_forcing_number ≤ (((1/2) · outer_connected_domination_number) + (1/2))) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MsP?OCAAWI?cK@KA?,verified
+(positive_semidefinite_zero_forcing_number ≤ (((1/9) · outer_connected_domination_number) + (8/9))) ⇒ connected & triangle_free,unranked,,1.1 random n=8..16,12,12,KsbCCA?_C?G?,verified
+(positive_semidefinite_zero_forcing_number ≤ (((1/9) · outer_connected_domination_number) + (8/9))) ⇒ planar & triangle_free,unranked,,1.1 random n=8..16,12,12,KsbCCA?_C?G?,verified
+(positive_semidefinite_zero_forcing_number ≤ (((1/9) · outer_connected_domination_number) + (8/9))) ⇒ triangle_free,unranked,,1.1 random n=8..16,12,12,KsbCCA?_C?G?,verified
+(positive_semidefinite_zero_forcing_number ≤ (((2/9) · connected_zero_forcing_number) + (7/9))) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,12,14,KsaKCY?_C?O?,verified
+(positive_semidefinite_zero_forcing_number ≤ ((1/3) · connected_zero_forcing_number)) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,11,13,J{bcCA?_C??,verified
+(positive_semidefinite_zero_forcing_number ≤ ((1/4) · restrained_domination_number)) ⇒ planar & triangle_free,unranked,,1.1 random n=8..16,10,10,IsaDC?_G?,verified
+(positive_semidefinite_zero_forcing_number ≤ ((1/4) · restrained_domination_number)) ⇒ triangle_free,unranked,,1.1 random n=8..16,10,10,IsaDC?_G?,verified
+(positive_semidefinite_zero_forcing_number ≤ ((3/4) · average_shortest_path_length)) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,13,15,L~CGGC@?G?_@?@,verified
+(positive_semidefinite_zero_forcing_number ≤ power_domination_number) ⇒ K_4_free,unranked,,1.1 random n=8..16,10,12,ItlA@?@?O,verified
+(positive_semidefinite_zero_forcing_number ≤ power_domination_number) ⇒ planar,unranked,,1.2 random n=8..16,11,14,Js?GRpoG@??,verified
+(positive_semidefinite_zero_forcing_number ≤ power_domination_number) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,10,12,ItlA@?@?O,verified
+(power_domination_number < (((1/2) · well_splitting_number) + (-1/2))) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(power_domination_number < (((1/2) · well_splitting_number) + (-1/2))) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(power_domination_number < (((1/4) · connected_zero_forcing_number) + (1/4))) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+(power_domination_number < (((1/4) · residue) + (1/4))) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,M{OgO?P?oA?sCA?E_,verified
+(power_domination_number < (((1/8) · annihilation_number) + (1/4))) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,M{OgO?P?oA?sCA?E_,verified
+(power_domination_number < ((1/4) · outer_connected_domination_number)) ⇒ ¬cubic,unranked,,1.1 random n=8..16,16,24,OsP?oWD?h?C??B?E??o_B,verified
+(power_domination_number < ((1/9) · triameter)) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,M{OgO?P?oA?sCA?E_,verified
+(power_domination_number < ((2/7) · connected_zero_forcing_number)) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+(power_domination_number = (((1/4) · order) + (1/2))) ⇒ ¬eulerian,unranked,,3.1 mutate near-misses,18,24,QsdAACC@HG??G@?@??h?G??_?AG,verified
+(radius < (((1/3) · three_rainbow_domination_number) + (-2/3))) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,11,14,Jj?Gwc_GGA?,verified
+(radius < (((1/6) · vertex_cover_number) + (5/6))) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,16,15,OsaCCA?G?_@?@??_?G?@?,verified
+(radius < ((1/3) · residue)) ⇒ ¬claw_free,unranked,,3.3 mutate near-misses,18,32,Q~~{A@@G@?a?C@A?@?GG?@?C?G?,verified
+(radius < ((1/3) · vertex_clique_cover_number)) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,13,18,L~`@@CbC?C?G?G,verified
+(radius < ((1/5) · three_rainbow_domination_number)) ⇒ ¬claw_free,unranked,,2 hand-picked families n<=19,14,22,M~}A@?`C?_`?A@@??,verified
+(radius < (chromatic_number + -1)) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+(radius < (well_splitting_number + -2)) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(radius < (well_splitting_number + -2)) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(radius = (((2/7) · edge_cover_number) + (-1/7))) ⇒ ¬subcubic,unranked,,3.12 mutate near-misses,17,16,PsOOGG_G?_?O?_?A?@?A??O?,verified
+(radius = ((1/4) · vertex_cover_number)) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,16,15,OsaCCA?G?_@?@??_?G?@?,verified
+(radius = ((1/5) · triameter)) ⇒ ¬cubic,unranked,,3.1 mutate near-misses,16,24,O}?GOOC@?D?TKO?C?AGAB,verified
+(radius = ((1/5) · triameter)) ⇒ ¬regular,unranked,,1.3 random n=8..16,16,32,Os`aQ?SKGB?JI_D??HgSE,verified
+(residue < (((1/2) · independence_number) + (1/2))) ⇒ ¬chordal,unranked,,1.1 random n=8..16,13,20,Ltmq?DA?gDC?C?,verified
+(residue < (((7/9) · zero_adjacency_eigenvalues_count) + (8/9))) ⇒ ¬tree,unranked,,1.1 random n=8..16,16,15,OsPA@?_G?_A??@??_?O?C,verified
+(residue ≤ ((1/2) · independence_number)) ⇒ ¬chordal,unranked,,1.1 random n=8..16,13,20,Ltmq?DA?gDC?C?,verified
+(residue ≤ ((3/4) · zero_adjacency_eigenvalues_count)) ⇒ ¬chordal,unranked,,2 hand-picked families n<=19,11,24,J~zcCEB_sE?,verified
+(restrained_domination_number < (((1/2) · connected_zero_forcing_number) + (3/2))) ⇒ ¬tree,unranked,,1.4 random n=8..16,15,14,N`G?GG??G__@A_O?GG?,verified
+(restrained_domination_number < (((5/6) · total_zero_forcing_number) + (1/3))) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,15,14,NsaA@?G?_C?G?O?G?C?,verified
+(restrained_domination_number < ((2/3) · sub_total_domination_number)) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,11,12,JqCgGGA?GA_,verified
+(restrained_domination_number < (residue + -1)) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,10,14,IwCX@Cb@G,verified
+(restrained_domination_number = (((2/3) · sub_total_domination_number) + (-1/3))) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,11,12,JqCgGGA?GA_,verified
+(restrained_domination_number = ((2/3) · annihilation_number)) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,IsO__GG?_,verified
+(restrained_domination_number ≤ average_shortest_path_length) ⇒ ¬bipartite,unranked,,3.1 mutate near-misses,10,12,IpC_IS_?W,verified
+(restrained_domination_number ≤ average_shortest_path_length) ⇒ ¬triangle_free,unranked,,3.1 mutate near-misses,10,12,IpC_IS_?W,verified
+(roman_domination_number < (((1/2) · triameter) + -1)) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,10,13,IsooOSC@G,verified
+(roman_domination_number < ((4/3) · min_maximal_matching_number)) ⇒ ¬tree,unranked,,2 hand-picked families n<=19,15,14,NsaCC@?G?_@?@??_?G?,verified
+(roman_domination_number < diameter) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,10,13,IsooOSC@G,verified
+(roman_domination_number < two_rainbow_domination_number) ⇒ ¬regular,unranked,,1.1 random n=8..16,10,20,IvdBPGFBW,verified
+(roman_domination_number = (((4/3) · diameter) + (4/3))) ⇒ ¬tree,unranked,,1.1 random n=8..16,11,10,JsPA?OC?_?_,verified
+(roman_domination_number = (((4/3) · vertex_cover_number) + (4/3))) ⇒ K_4_free,unranked,,1.2 random n=8..16,13,16,LtPIY@?A?O?_@?,verified
+(roman_domination_number = ((4/3) · chromatic_number)) ⇒ K_4_free,unranked,,1.1 random n=8..16,14,23,M~~y@?OA?A?G?@?G?,verified
+(size < ((5/3) · vertex_clique_cover_number)) ⇒ planar,unranked,,3.2 mutate near-misses,13,16,Ls`gGGC@?G?_Y?,verified
+(size < (2 · connected_zero_forcing_number)) ⇒ connected & planar,unranked,,1.1 random n=8..16,10,15,I~aFcA?_?,verified
+(size < (2 · connected_zero_forcing_number)) ⇒ planar,unranked,,1.1 random n=8..16,10,15,I~aFcA?_?,verified
+(size < (2 · edge_cover_number)) ⇒ planar,unranked,,1.1 random n=8..16,14,17,MqO`?C@?OA@o?@BC?,verified
+(size < triameter) ⇒ connected & planar,unranked,,1.2 random n=8..16,10,13,Is?J_Ds?O,verified
+(size < triameter) ⇒ planar,unranked,,1.2 random n=8..16,10,13,Is?J_Ds?O,verified
+(size = ((3 · residue) + -4)) ⇒ planar,unranked,,1.3 random n=8..16,13,20,L}bcSBc_A?G?O?,verified
+(size ≤ (((17/8) · connected_zero_forcing_number) + (-5/4))) ⇒ connected & planar,unranked,,1.1 random n=8..16,10,15,I~aFcA?_?,verified
+(size ≤ (((17/8) · connected_zero_forcing_number) + (-5/4))) ⇒ planar,unranked,,1.1 random n=8..16,10,15,I~aFcA?_?,verified
+(size ≤ (((3/2) · edge_cover_number) + (-3/2))) ⇒ K_4_free,unranked,,3.1 mutate near-misses,13,15,L{aCCB__C?O?_?,verified
+(size ≤ (((3/2) · edge_cover_number) + (-3/2))) ⇒ planar & K_4_free,unranked,,3.1 mutate near-misses,13,15,L{aCCB__C?O?_?,verified
+(size ≤ (((3/2) · largest_laplacian_eigenvalue) + (-3/2))) ⇒ planar,unranked,,3.5 mutate near-misses,13,18,LuaCCBO_C?O?sG,verified
+(size ≤ ((3/2) · maximum_degree)) ⇒ planar,unranked,,3.5 mutate near-misses,13,18,LuaCCBO_C?O?sG,verified
+(slater < ((1/3) · connected_zero_forcing_number)) ⇒ ¬subcubic,unranked,,1.2 random n=8..16,16,15,OoCO_P@O???@?CG@??_?_,verified
+(slater < ((1/5) · three_rainbow_domination_number)) ⇒ ¬claw_free,unranked,,1.4 random n=8..16,14,23,M~~y@?G?O?_C???A_,verified
+(slater < ((2/7) · three_rainbow_domination_number)) ⇒ ¬subcubic,unranked,,1.2 random n=8..16,12,12,K`?I?C@D?G_D,verified
+(slater < (chromatic_number + -1)) ⇒ ¬triangle_free,unranked,,1.1 random n=8..16,11,20,JsaAR?eEWm?,verified
+(slater = (((1/8) · triameter) + (1/4))) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,13,20,L{e[y?_?_??D?S,verified
+(slater = (((3/4) · independence_number) + (1/2))) ⇒ claw_free,unranked,,3.1 mutate near-misses,17,23,P{O_oW??G@_@?@?`??O?B??k,verified
+(slater = (triameter + -7)) ⇒ ¬tree,unranked,,1.1 random n=8..16,11,10,JiO`@?C@?G?,verified
+(slater = vertex_clique_cover_number) ⇒ claw_free,unranked,,3.3 mutate near-misses,11,17,J~GGWO@?WB_,verified
+(slater ≤ (((11/14) · sub_total_domination_number) + (-5/7))) ⇒ K_4_free,unranked,,3.3 mutate near-misses,18,20,Qtl?_?@?OA?S?C?_??G?@??G?A?,verified
+(slater ≤ ((1/2) · harmonic_index)) ⇒ ¬tree,unranked,,1.1 random n=8..16,12,11,KsaCA@?O?AC?,verified
+(smallest_adjacency_eigenvalue ≤ ((-24/17) · matching_number)) ⇒ K_4_free,unranked,,1.2 random n=8..16,11,13,JsaCCQH_C??,verified
+(smallest_adjacency_eigenvalue ≤ ((-3/2) · clique_number)) ⇒ K_4_free,unranked,,3.1 mutate near-misses,15,45,NsaBzx{^JWJ_Z?N?@E?,verified
+(smallest_adjacency_eigenvalue ≤ -zero_forcing_number) ⇒ connected & planar,unranked,,1.1 random n=8..16,11,21,JsCIgCT\Ra?,verified
+(smallest_adjacency_eigenvalue ≤ -zero_forcing_number) ⇒ planar,unranked,,1.1 random n=8..16,11,21,JsCIgCT\Ra?,verified
+(spectral_radius < ((11/19) · maximum_degree)) ⇒ ¬claw_free,unranked,,2 hand-picked families n<=19,11,30,J~~{CEB_{F_,verified
+(spectral_radius ≤ (((1/2) · well_splitting_number) + 1)) ⇒ K_4_free,unranked,,3.7 mutate near-misses,15,27,N~aKAH?C_o@C@K?`?HG,verified
+(spectral_radius ≤ (((2/17) · connected_zero_forcing_number) + (30/17))) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,14,19,M~CGGC@?G?_@?B?B_,verified
+(spectral_radius ≤ ((3/5) · radius)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(spectral_radius ≤ ((3/5) · radius)) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(sub_total_domination_number < (((1/10) · independence_number) + (7/5))) ⇒ ¬claw_free,unranked,,1.3 random n=8..16,13,23,Lj\zw?PCGO?_?_,verified
+(sub_total_domination_number = (((3/2) · restrained_domination_number) + (1/2))) ⇒ ¬bipartite,unranked,,2 hand-picked families n<=19,11,12,JqCgGGA?GA_,verified
+(sub_total_domination_number ≤ ((2/5) · connected_zero_forcing_number)) ⇒ ¬subcubic,unranked,,3.15 mutate near-misses,18,19,QiGGGCB?W?_@?@??_?G?@??C??O,verified
+(three_rainbow_domination_number < (((5/4) · total_domination_number) + (1/2))) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(three_rainbow_domination_number < ((2 · sub_total_domination_number) + -1)) ⇒ ¬eulerian,unranked,,1.1 random n=8..16,13,26,Lu`JOkk?O@cBCF,verified
+(three_rainbow_domination_number < ((6/7) · well_splitting_number)) ⇒ ¬triangle_free,unranked,,2 hand-picked families n<=19,16,50,Osa?@|]ZbkNO?^?^N_Bw?,verified
+(three_rainbow_domination_number < positive_semidefinite_zero_forcing_number) ⇒ ¬planar,unranked,,2 hand-picked families n<=19,11,24,J|uCKED]?N?,verified
+(three_rainbow_domination_number < total_zero_forcing_number) ⇒ ¬planar,unranked,,2 hand-picked families n<=19,11,18,J{aKB@`B?W_,verified
+(three_rainbow_domination_number = (((5/3) · positive_semidefinite_zero_forcing_number) + (8/3))) ⇒ K_4_free,unranked,,1.1 random n=8..16,12,16,KsaCLA?_K@g?,verified
+(three_rainbow_domination_number = (((8/9) · double_roman_domination_number) + (-4/3))) ⇒ ¬tree,unranked,,1.1 random n=8..16,14,13,MiGOGOGA?A?G?G?C?,verified
+(three_rainbow_domination_number = (zero_adjacency_eigenvalues_count + 1)) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+(three_rainbow_domination_number ≤ (((4/3) · restrained_domination_number) + (-7/3))) ⇒ planar,unranked,,2 hand-picked families n<=19,15,20,N~}CA@?G@?A?C?A?@??,verified
+(three_rainbow_domination_number ≤ (((4/3) · restrained_domination_number) + (-7/3))) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,13,15,LseCsA?_C?A??_,verified
+(three_rainbow_domination_number ≤ restrained_domination_number) ⇒ K_4_free,unranked,,3.9 mutate near-misses,10,12,I{baA?_G?,verified
+(three_rainbow_domination_number ≤ restrained_domination_number) ⇒ planar & K_4_free,unranked,,3.9 mutate near-misses,10,12,I{baA?_G?,verified
+(total_domination_number < ((1/2) · connected_zero_forcing_number)) ⇒ ¬subcubic,unranked,,1.2 random n=8..16,16,15,OoCO_P@O???@?CG@??_?_,verified
+(total_domination_number < ((1/2) · well_splitting_number)) ⇒ ¬planar,unranked,,1.1 random n=8..16,10,23,ItjuQHjGW,verified
+(total_domination_number < ((2/3) · vertex_clique_cover_number)) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,12,44,K}}m~bzSxIbv,verified
+(total_domination_number < matching_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,Ih?GQ?A?o,verified
+(total_domination_number < vertex_cover_number) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,Ih?GQ?A?o,verified
+(total_domination_number = (((1/4) · triameter) + (1/4))) ⇒ ¬triangle_free,unranked,,3.3 mutate near-misses,10,10,IqO`_G@C?,verified
+(total_domination_number = (((3/4) · connected_zero_forcing_number) + (-1/4))) ⇒ connected & planar,unranked,,1.1 random n=8..16,12,17,KiTYo_OA?K?@,verified
+(total_domination_number = (((3/4) · connected_zero_forcing_number) + (-1/4))) ⇒ planar,unranked,,1.1 random n=8..16,12,17,KiTYo_OA?K?@,verified
+(total_domination_number = (((4/7) · connected_zero_forcing_number) + (2/7))) ⇒ connected & planar,unranked,,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+(total_domination_number = (((4/7) · connected_zero_forcing_number) + (2/7))) ⇒ planar,unranked,,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+(total_domination_number ≤ (((1/2) · three_rainbow_domination_number) + -1)) ⇒ ¬subcubic,unranked,,3.1 mutate near-misses,16,15,OoKOa?G???_A?c?A?@?A?,verified
+(total_zero_forcing_number < (((1/2) · connected_zero_forcing_number) + (3/2))) ⇒ ¬cubic,unranked,,1.1 random n=8..16,14,21,MvW?GKEA?@?H?E?D_,verified
+(total_zero_forcing_number < (((1/2) · outer_connected_domination_number) + 1)) ⇒ ¬cubic,unranked,,1.1 random n=8..16,16,24,OsP?oWD?h?C??B?E??o_B,verified
+(total_zero_forcing_number < (((4/7) · largest_laplacian_eigenvalue) + (-2/7))) ⇒ ¬regular,unranked,,1.1 random n=8..16,14,21,MtX?GCABOB?@?HC@_,verified
+(total_zero_forcing_number < ((1/2) · maximum_degree)) ⇒ connected & planar,unranked,,1.1 random n=8..16,10,18,IiXaQPEV?,verified
+(total_zero_forcing_number < ((1/2) · maximum_degree)) ⇒ planar,unranked,,1.1 random n=8..16,10,18,IiXaQPEV?,verified
+(total_zero_forcing_number < (annihilation_number + -2)) ⇒ ¬cograph,unranked,,1.1 random n=8..16,10,16,IsmCKIC`O,verified
+(total_zero_forcing_number = (((1/4) · connected_zero_forcing_number) + (3/2))) ⇒ K_4_free,unranked,,3.1 mutate near-misses,12,15,K~CGGC@?G?_B,verified
+(total_zero_forcing_number = (((1/4) · connected_zero_forcing_number) + (3/2))) ⇒ connected & K_4_free,unranked,,3.1 mutate near-misses,12,15,K~CGGC@?G?_B,verified
+(total_zero_forcing_number = (((1/4) · connected_zero_forcing_number) + (3/2))) ⇒ planar & K_4_free,unranked,,3.1 mutate near-misses,12,15,K~CGGC@?G?_B,verified
+(total_zero_forcing_number = (((12/11) · two_forcing_number) + (10/11))) ⇒ K_4_free,unranked,,3.1 mutate near-misses,16,78,O~zfFB_wB~n}^{^{N}B~_,verified
+(total_zero_forcing_number = (((12/11) · two_forcing_number) + (10/11))) ⇒ connected & K_4_free,unranked,,3.1 mutate near-misses,16,78,O~zfFB_wB~n}^{^{N}B~_,verified
+(triameter < (((4/3) · vertex_clique_cover_number) + (-4/3))) ⇒ ¬subcubic,unranked,,1.1 random n=8..16,15,22,NsP?OO_GOcAA?Y@H?o?,verified
+(triameter < (((5/2) · chromatic_number) + -5)) ⇒ ¬K_4_free,unranked,,3.15 mutate near-misses,12,32,K}mpGTQFwIdF,verified
+(triameter < (((5/2) · well_splitting_number) + (-9/2))) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(triameter < (((7/3) · positive_semidefinite_zero_forcing_number) + -4)) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(triameter < (((7/3) · positive_semidefinite_zero_forcing_number) + -4)) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,18,27,QsP@P?AA?Ga_?Q?K?C_?E??KP?G,verified
+(triameter = (((16/5) · independence_number) + (-7/5))) ⇒ claw_free,unranked,,1.1 random n=8..16,13,13,LqO__cA?O@?A?@,verified
+(triameter = (((16/5) · independence_number) + (-7/5))) ⇒ connected & claw_free,unranked,,1.1 random n=8..16,13,13,LqO__cA?O@?A?@,verified
+(triameter = (((3/7) · independence_number) + (30/7))) ⇒ ¬claw_free,unranked,,1.1 random n=8..16,10,24,I~TiXwdEO,verified
+(triameter = ((4 · total_domination_number) + -1)) ⇒ ¬triangle_free,unranked,,3.3 mutate near-misses,10,10,IqO`_G@C?,verified
+(triameter = ((5/2) · sub_total_domination_number)) ⇒ ¬tree,unranked,,3.4 mutate near-misses,19,18,RsaCA?_?G_?@A???_?GG???CA????G,verified
+(two_forcing_number < (((1/2) · edge_cover_number) + (-3/2))) ⇒ ¬cograph,unranked,,3.12 mutate near-misses,11,16,J{aECY?oCA?,verified
+(two_forcing_number < (((1/4) · order) + (-3/4))) ⇒ ¬cograph,unranked,,1.1 random n=8..16,16,32,O{bEEB?omDWS_?_?o?S?C,verified
+(two_forcing_number < (((2/3) · vertex_cover_number) + (-5/3))) ⇒ ¬cograph,unranked,,1.1 random n=8..16,10,19,I}uCKMC`G,verified
+(two_forcing_number < (((3/4) · slater) + (-1/2))) ⇒ K_4_free,unranked,,1.1 random n=8..16,11,14,Jj[@G?@CGP?,verified
+(two_forcing_number < ((1/2) · slater)) ⇒ K_4_free,unranked,,1.1 random n=8..16,11,14,Jj[@G?@CGP?,verified
+(two_forcing_number = (((1/5) · positive_semidefinite_zero_forcing_number) + (3/5))) ⇒ K_4_free,unranked,,1.1 random n=8..16,12,24,KxKw?CJ@wP@f,verified
+(two_forcing_number = (((1/5) · positive_semidefinite_zero_forcing_number) + (3/5))) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,12,24,KxKw?CJ@wP@f,verified
+(two_forcing_number = (((1/5) · positive_semidefinite_zero_forcing_number) + (3/5))) ⇒ connected & planar,unranked,,1.1 random n=8..16,12,29,K}}JIKqGg`_J,verified
+(two_forcing_number = (((1/5) · positive_semidefinite_zero_forcing_number) + (3/5))) ⇒ planar,unranked,,1.1 random n=8..16,12,29,K}}JIKqGg`_J,verified
+(two_forcing_number = (((1/5) · positive_semidefinite_zero_forcing_number) + (3/5))) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,12,24,KxKw?CJ@wP@f,verified
+(two_forcing_number = (((1/5) · zero_forcing_number) + (3/5))) ⇒ K_4_free,unranked,,1.1 random n=8..16,12,24,KxKw?CJ@wP@f,verified
+(two_forcing_number = (((1/6) · zero_forcing_number) + (2/3))) ⇒ connected & planar,unranked,,1.1 random n=8..16,14,28,M~{Og{H@?G_O?h?G_,verified
+(two_forcing_number = (((1/6) · zero_forcing_number) + (2/3))) ⇒ planar,unranked,,1.1 random n=8..16,14,28,M~{Og{H@?G_O?h?G_,verified
+(two_forcing_number = (((1/8) · connected_zero_forcing_number) + (3/4))) ⇒ connected & K_4_free,unranked,,2 hand-picked families n<=19,15,18,NsPIY@?A?O?_@??_?OG,verified
+(two_forcing_number = (((1/8) · connected_zero_forcing_number) + (3/4))) ⇒ connected & planar,unranked,,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+(two_forcing_number = (((1/8) · connected_zero_forcing_number) + (3/4))) ⇒ planar,unranked,,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+(two_forcing_number = (((1/8) · connected_zero_forcing_number) + (3/4))) ⇒ planar & K_4_free,unranked,,2 hand-picked families n<=19,15,18,NsPIY@?A?O?_@??_?OG,verified
+(two_forcing_number = (((11/12) · total_zero_forcing_number) + (-5/6))) ⇒ connected & K_4_free,unranked,,3.1 mutate near-misses,16,78,O~zfFB_wB~n}^{^{N}B~_,verified
+(two_forcing_number = (((3/8) · zero_forcing_number) + (1/4))) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,16,46,O~~~wCb@?G`bGGGGeCWoH,verified
+(two_forcing_number = (((7/4) · positive_semidefinite_zero_forcing_number) + (-5/2))) ⇒ connected & K_4_free,unranked,,3.1 mutate near-misses,16,21,OsaECA?_K?OG_?_?O_CG@,verified
+(two_rainbow_domination_number < (((3/4) · connected_zero_forcing_number) + (3/4))) ⇒ ¬tree,unranked,,1.1 random n=8..16,11,10,JqG?gCG?G@?,verified
+(two_rainbow_domination_number < ((2/3) · connected_zero_forcing_number)) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+(two_rainbow_domination_number < ((2/3) · three_rainbow_domination_number)) ⇒ ¬cubic,unranked,,1.3 random n=8..16,16,24,OsPOoS_G?H_C?O?C_?o?J,verified
+(two_rainbow_domination_number = (((7/4) · restrained_domination_number) + (5/4))) ⇒ ¬bipartite,unranked,,3.1 mutate near-misses,17,18,PsaA@?OA?G???@?@?W?@_?A_,verified
+(two_rainbow_domination_number = (((7/4) · restrained_domination_number) + (5/4))) ⇒ ¬triangle_free,unranked,,3.1 mutate near-misses,17,18,PsaA@?OA?G???@?@?W?@_?A_,verified
+(two_rainbow_domination_number ≤ ((3/4) · connected_zero_forcing_number)) ⇒ ¬tree,unranked,,1.1 random n=8..16,13,12,Lq?W@CA?G?_A@?,verified
+(vertex_clique_cover_number < (((3/2) · restrained_domination_number) + -2)) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,15,20,NsdAACc@?G_C?HG?C?G,verified
+(vertex_clique_cover_number < (((3/4) · vertex_cover_number) + (1/4))) ⇒ ¬triangle_free,unranked,,1.3 random n=8..16,12,20,Ks`APWqG?a`a,verified
+(vertex_clique_cover_number < (((3/8) · triameter) + (-1/8))) ⇒ ¬cubic,unranked,,1.3 random n=8..16,14,21,MtPH?_A?G@_RAO@O_,verified
+(vertex_clique_cover_number < (((3/8) · triameter) + (-1/8))) ⇒ ¬regular,unranked,,1.3 random n=8..16,14,21,MtPH?_A?G@_RAO@O_,verified
+(vertex_clique_cover_number < (((5/2) · power_domination_number) + (-3/2))) ⇒ ¬tree,unranked,,1.1 random n=8..16,12,11,KsaAA?_G?O@?,verified
+(vertex_clique_cover_number < (((5/2) · well_splitting_number) + (-13/2))) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(vertex_clique_cover_number < (((5/2) · well_splitting_number) + (-13/2))) ⇒ ¬subcubic,unranked,,2 hand-picked families n<=19,16,24,OsP@@?I@_Q?_?HCB?GO_`,verified
+(vertex_clique_cover_number < positive_semidefinite_zero_forcing_number) ⇒ ¬triangle_free,unranked,,1.2 random n=8..16,16,47,OsaBj@?OBg@^A}NKFe?z_,verified
+(vertex_clique_cover_number = ((3/2) · restrained_domination_number)) ⇒ ¬tree,unranked,,1.1 random n=8..16,10,9,IsO__GG?_,verified
+(vertex_clique_cover_number ≤ (((4/3) · slater) + (-2/3))) ⇒ claw_free,unranked,,3.3 mutate near-misses,11,17,J~GGWO@?WB_,verified
+(vertex_cover_number < (((5/8) · connected_zero_forcing_number) + (3/8))) ⇒ ¬claw_free,unranked,,2 hand-picked families n<=19,13,14,LxCGGC@?G?_@?B,verified
+(vertex_cover_number < (((9/5) · domination_number) + (-6/5))) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,18,27,QsWJGG@?O@_@?L?@??G?AC?KO?o,verified
+(vertex_cover_number < ((3/2) · average_shortest_path_length)) ⇒ connected & planar,unranked,,1.1 random n=8..16,10,13,Is\oOOG@?,verified
+(vertex_cover_number < ((3/2) · average_shortest_path_length)) ⇒ planar,unranked,,1.1 random n=8..16,10,13,Is\oOOG@?,verified
+(vertex_cover_number < ((3/2) · average_shortest_path_length)) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,10,13,Is\oOOG@?,verified
+(vertex_cover_number < ((4/3) · radius)) ⇒ K_4_free,unranked,,1.2 random n=8..16,10,12,I~GO?K?AG,verified
+(vertex_cover_number < ((4/3) · radius)) ⇒ connected & K_4_free,unranked,,1.2 random n=8..16,10,12,I~GO?K?AG,verified
+(vertex_cover_number < ((4/3) · radius)) ⇒ connected & planar,unranked,,3.1 mutate near-misses,10,13,IpDA?KEAW,verified
+(vertex_cover_number < ((4/3) · radius)) ⇒ planar,unranked,,3.1 mutate near-misses,10,13,IpDA?KEAW,verified
+(vertex_cover_number < ((4/3) · radius)) ⇒ planar & K_4_free,unranked,,1.2 random n=8..16,10,12,I~GO?K?AG,verified
+(vertex_cover_number ≤ (((11/19) · second_largest_adjacency_eigenvalue) + 2)) ⇒ K_4_free,unranked,,1.2 random n=8..16,14,16,M{aCF@?OA?G?O?O??,verified
+(vertex_cover_number ≤ (((11/19) · second_largest_adjacency_eigenvalue) + 2)) ⇒ planar,unranked,,1.1 random n=8..16,11,17,JsaCBO@?R{?,verified
+(vertex_cover_number ≤ (((11/19) · second_largest_adjacency_eigenvalue) + 2)) ⇒ planar & K_4_free,unranked,,1.1 random n=8..16,11,17,JsaCBO@?R{?,verified
+(vertex_cover_number ≤ (((3/2) · average_shortest_path_length) + (-1/2))) ⇒ connected & planar,unranked,,3.15 mutate near-misses,13,16,Ls`r_GC@?C?O?_,verified
+(vertex_cover_number ≤ ((3/2) · average_shortest_path_length)) ⇒ K_4_free,unranked,,1.1 random n=8..16,13,15,LseCsA?_C?A??_,verified
+(vertex_cover_number ≤ ((3/2) · average_shortest_path_length)) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,13,15,LseCsA?_C?A??_,verified
+(vertex_cover_number ≤ ((3/4) · total_domination_number)) ⇒ K_4_free,unranked,,3.7 mutate near-misses,14,16,MoCGY[@?O@?A?A?@?,verified
+(well_splitting_number < ((1/5) · two_forcing_number)) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,13,30,L~}CKMF_C?oB_F,verified
+(well_splitting_number = (((1/3) · minimum_degree) + 2)) ⇒ ¬eulerian,unranked,,1.1 random n=8..16,12,38,KtndptZPYJgn,verified
+(well_splitting_number = (((1/3) · power_domination_number) + (2/3))) ⇒ ¬cubic,unranked,,2 hand-picked families n<=19,16,24,O{WGGKB?G?_B?B??a?G_B,verified
+(well_splitting_number = ((5/3) · minimum_degree)) ⇒ ¬eulerian,unranked,,1.1 random n=8..16,15,68,N~~mLzNeCuIMR|^^fcw,verified
+(zero_forcing_number < (((1/3) · connected_zero_forcing_number) + 2)) ⇒ connected & planar,unranked,,2 hand-picked families n<=19,15,20,N~}CA@?G@?A?C?A?@??,verified
+(zero_forcing_number < (((1/3) · sub_total_domination_number) + (5/3))) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(zero_forcing_number < (((12/11) · two_forcing_number) + (-1/11))) ⇒ claw_free,unranked,,1.1 random n=8..16,16,15,OsaCCA?_C?O?_?_?O?C??,verified
+(zero_forcing_number < (((14/13) · two_forcing_number) + (-1/13))) ⇒ ¬connected,unranked,,2 hand-picked families n<=19,18,17,QsaCCA?_C?O?_?_?O?C??_?A???,verified
+(zero_forcing_number < (((2/3) · connected_zero_forcing_number) + (2/3))) ⇒ ¬eulerian,unranked,,1.2 random n=8..16,11,14,Juc_GCB?___,verified
+(zero_forcing_number < (((3/2) · power_domination_number) + (1/2))) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,12,16,KsdaACC@H?C@,verified
+(zero_forcing_number < ((1/2) · maximum_degree)) ⇒ connected & planar,unranked,,1.1 random n=8..16,10,17,IiXaQPER?,verified
+(zero_forcing_number < ((1/2) · maximum_degree)) ⇒ planar,unranked,,1.1 random n=8..16,10,17,IiXaQPER?,verified
+(zero_forcing_number < ((2/3) · total_zero_forcing_number)) ⇒ planar,unranked,,2 hand-picked families n<=19,11,16,J~{`?_OA?O?,verified
+(zero_forcing_number < ((3/4) · sub_total_domination_number)) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,14,16,M~CGGC@?G?_@?@??_,verified
+(zero_forcing_number < (power_domination_number + 2)) ⇒ planar,unranked,,2 hand-picked families n<=19,11,16,J~{`?_OA?O?,verified
+(zero_forcing_number = (((3/8) · diameter) + (9/4))) ⇒ connected & planar,unranked,,2 hand-picked families n<=19,16,30,O~~~wC@?G?_@?@??_?G?@,verified
+(zero_forcing_number = (((8/3) · two_forcing_number) + (-2/3))) ⇒ connected & K_4_free,unranked,,1.1 random n=8..16,16,46,O~~~wCb@?G`bGGGGeCWoH,verified
+(zero_forcing_number = ((3/5) · edge_cover_number)) ⇒ planar,unranked,,1.1 random n=8..16,14,17,MiO@gO@?oA?OKA??_,verified
+(zero_forcing_number = power_domination_number) ⇒ K_4_free,unranked,,2 hand-picked families n<=19,12,14,K~aAA?_G?_A?,verified
+(zero_forcing_number = power_domination_number) ⇒ planar,unranked,,2 hand-picked families n<=19,15,20,N~}CA@?G@?A?C?A?@??,verified
+(zero_forcing_number = power_domination_number) ⇒ planar & K_4_free,unranked,,2 hand-picked families n<=19,12,14,K~aAA?_G?_A?,verified
+(zero_forcing_number ≤ (((1/2) · connected_zero_forcing_number) + (1/2))) ⇒ connected & planar,unranked,,1.2 random n=8..16,11,16,Ji?GW[N?___,verified
+(zero_forcing_number ≤ (((1/2) · connected_zero_forcing_number) + (1/2))) ⇒ planar,unranked,,1.2 random n=8..16,11,16,Ji?GW[N?___,verified
+(zero_forcing_number ≤ (((1/2) · connected_zero_forcing_number) + (1/2))) ⇒ ¬cubic,unranked,,1.1 random n=8..16,16,24,OtPX??@?OB?DA_?c??W?h,verified
+(zero_forcing_number ≤ (((14/13) · two_forcing_number) + (-1/13))) ⇒ chordal,unranked,,3.2 mutate near-misses,18,57,QsaCCA?_C?O?_?_?O?F~~^~x~~_,verified
+(zero_forcing_number ≤ (((14/13) · two_forcing_number) + (-1/13))) ⇒ chordal & claw_free,unranked,,2 hand-picked families n<=19,17,16,PsaCCA?_C?O?_?_?O?C??_??,verified
+(zero_forcing_number ≤ (((14/13) · two_forcing_number) + (-1/13))) ⇒ claw_free,unranked,,2 hand-picked families n<=19,17,16,PsaCCA?_C?O?_?_?O?C??_??,verified
+(zero_forcing_number ≤ (((5/6) · total_zero_forcing_number) + (-2/3))) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,12,16,KsdaACC@H?C@,verified
+(zero_forcing_number ≤ (((6/13) · spectral_radius) + (14/13))) ⇒ connected & planar,unranked,,3.10 mutate near-misses,13,37,LuucEEBu^wQUpA,verified
+(zero_forcing_number ≤ ((2/3) · connected_zero_forcing_number)) ⇒ ¬eulerian,unranked,,1.2 random n=8..16,11,14,Juc_GCB?___,verified
+(zero_forcing_number ≤ ((2/3) · total_zero_forcing_number)) ⇒ ¬eulerian,unranked,,2 hand-picked families n<=19,18,24,QsdAACC@?GcC?G?G_?_?HG??_?G,verified
+(zero_forcing_number ≤ -smallest_adjacency_eigenvalue) ⇒ connected & planar,unranked,,1.1 random n=8..16,11,21,JsCIgCT\Ra?,verified
+(zero_forcing_number ≤ -smallest_adjacency_eigenvalue) ⇒ planar,unranked,,1.1 random n=8..16,11,21,JsCIgCT\Ra?,verified
