@@ -11,7 +11,6 @@ submitted as AutoGraphForge issues [#9](https://github.com/JanPastorek/AutoGraph
 ## Read
 | File | What it is |
 |---|---|
-| [NOTE.md](NOTE.md) | The short essay |
 | [PROOF.md](PROOF.md) | Two graph families, the statements they refute, and the earlier work |
 | [RESULTS.md](RESULTS.md) | The computer screen, its caveats and prior work |
 | [Eulerian.lean](Eulerian.lean) | Lean proof of the five refutations in PROOF.md |
