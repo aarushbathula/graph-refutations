@@ -78,9 +78,14 @@ prior-work check was incomplete, 1 not verified, **0 admitted**.
 
 What this means for issues #9 and #10:
 - It treats line 575 (#9) as an immediate variation of a published graph.
-- It verified 94b0d5a1 (line 733) and had passed it until #10 reported it; it was then excluded for that reason. This
-  was before the check on published graphs that removed its other late candidate.
-- It recorded the other six statements in #10 as reported by that issue and did not vet them.
+- It shortlisted 94b0d5a1 (line 733) at 20:51 UTC, before #10 was posted (21:05:51 UTC), and verified it. At 21:19 UTC
+  it excluded the statement solely because #10 reports it with the same graph. #10 is our own post, so this is not
+  evidence of an earlier report by anyone else. The graph came from the screen described above. It had passed
+  that session's earlier source and literature checks, but left the pool before the construction-specific check on
+  published graphs (21:28 to 21:34 UTC) and was not put through it.
+- It recorded the other six statements in #10 as reported by that issue and did not audit them under this rule.
+- After that audit closed, a follow-up Codex check in the same folder (21:39 to 21:42 UTC) confirmed by separately
+  written code and argument that all seven refutations in #10 are mathematically correct. It did not assess novelty.
 - So none of the eight has independent support under this stricter rule. "No earlier report found" refers to public
   refutations of the statements in a limited search. It is not a claim that the graphs or ideas are new; some are
   likely standard constructions.
